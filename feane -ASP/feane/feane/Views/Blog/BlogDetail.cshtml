@@ -1,0 +1,602 @@
+﻿@model feane.Models.Blog
+@using Microsoft.AspNetCore.Http
+@using System.Security.Claims
+@{
+    var isLogin = User.Identity.IsAuthenticated;
+    var userName = User.Identity.Name;
+    var role = User.FindFirstValue(ClaimTypes.Role);
+}
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<style>
+    .hero_area {
+        height: auto !important;
+        min-height: auto !important;
+        padding-bottom: 0 !important;
+    }
+
+    .bg-box img {
+        height: 600px;
+        object-fit: cover;
+    }
+
+    .main-title {
+        font-family: "Poppins", sans-serif !important;
+        font-size: 2.5rem;
+        font-weight: bold;
+        text-align: center;
+        margin-top: 150px;
+        color: #8B4513;
+    }
+
+    .user-dropdown {
+        position: relative;
+    }
+
+    .user-btn {
+        background: transparent;
+        border: none;
+        color: #fff;
+        font-weight: 600;
+        cursor: pointer;
+        padding: 8px 14px;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        cursor: pointer;
+        padding: 8px 12px;
+        border-radius: 25px;
+        transition: background 0.3s ease;
+    }
+
+        .user-btn i {
+            font-size: 14px;
+        }
+
+        .user-btn:hover {
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+    .dropdown-menu {
+        position: absolute;
+        top: 120%;
+        right: 0;
+        min-width: 220px;
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        list-style: none;
+        padding: 10px 0;
+        display: none;
+        z-index: 9999;
+        animation: dropdownFade 0.25s ease;
+    }
+
+        .dropdown-menu.show {
+            display: block;
+        }
+
+        .dropdown-menu li a {
+            display: block;
+            padding: 10px 18px;
+            color: #333;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background 0.25s ease, color 0.25s ease;
+        }
+
+            .dropdown-menu li a:hover {
+                background: #f6f6f6;
+                color: #ffbe33;
+            }
+
+    .divider {
+        height: 1px;
+        background: #eee;
+        margin: 6px 0;
+    }
+
+
+    /* ===== POST DETAIL ===== */
+    .post-detail {
+        background: #fff;
+        border-radius: 18px;
+        padding: 30px;
+        margin-top: 40px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    .post-image {
+        width: 100%;
+        height: 420px;
+        object-fit: cover;
+        border-radius: 14px;
+        margin-bottom: 25px;
+    }
+
+    .post-title {
+        font-size: 2.2rem;
+        font-weight: 700;
+        color: #222;
+        margin-bottom: 18px;
+        line-height: 1.3;
+    }
+
+    .post-content p {
+        font-size: 1.05rem;
+        line-height: 1.8;
+        color: #555;
+        margin-bottom: 15px;
+    }
+
+    /* ===== REACTIONS ===== */
+    .reactions {
+        margin: 30px 0;
+        padding: 20px 25px;
+        background: #f8f8f8;
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+        .reactions span {
+            font-size: 1.1rem;
+            color: #333;
+        }
+
+        .reactions button {
+            background: #ffbe33;
+            border: none;
+            color: #fff;
+            padding: 8px 16px;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+
+            .reactions button:hover {
+                background: #e6a400;
+                transform: translateY(-1px);
+            }
+
+    /* ===== COMMENTS ===== */
+    .comments {
+        background: #fff;
+        border-radius: 18px;
+        padding: 25px;
+        margin-bottom: 40px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+        .comments h3 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #222;
+        }
+
+    .comment-list {
+        margin-bottom: 20px;
+    }
+
+    .comment-item {
+        display: flex;
+        gap: 15px;
+        padding: 15px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+        .comment-item:last-child {
+            border-bottom: none;
+        }
+
+    .comment-avatar {
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    .comment-content h5 {
+        font-size: 0.95rem;
+        font-weight: 600;
+        margin-bottom: 5px;
+        color: #222;
+    }
+
+    .comment-content p {
+        margin: 0;
+        font-size: 0.95rem;
+        color: #555;
+    }
+
+    /* ===== COMMENT FORM ===== */
+    .comment-form textarea {
+        width: 100%;
+        min-height: 100px;
+        border-radius: 12px;
+        border: 1px solid #ddd;
+        padding: 12px 15px;
+        font-size: 0.95rem;
+        resize: none;
+        outline: none;
+    }
+
+        .comment-form textarea:focus {
+            border-color: #ffbe33;
+        }
+
+    .comment-form button {
+        margin-top: 12px;
+        background: #ffbe33;
+        border: none;
+        color: #fff;
+        padding: 10px 22px;
+        border-radius: 30px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background 0.25s ease;
+    }
+
+        .comment-form button:hover {
+            background: #e6a400;
+        }
+
+    /* ===== RELATED POSTS ===== */
+    .related-posts {
+        margin-bottom: 60px;
+    }
+
+        .related-posts h3 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #222;
+        }
+
+    .related-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 22px;
+    }
+
+    .related-item {
+        background: #fff;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+        cursor: pointer;
+    }
+
+        .related-item:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+
+        .related-item img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .related-item h4 {
+            padding: 15px;
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: #333;
+        }
+
+    .reaction-buttons {
+        display: flex;
+        gap: 12px;
+        margin: 15px 0 25px;
+    }
+
+    .reaction-btn {
+        border: 1px solid #ddd;
+        background: #fff;
+        padding: 8px 16px;
+        border-radius: 20px;
+        cursor: pointer;
+        font-weight: 500;
+    }
+
+        .reaction-btn:hover {
+            background: #f8f8f8;
+        }
+
+    .active-reaction {
+        background: #ffbe33;
+        color: #fff;
+        border-color: #ffbe33;
+    }
+
+  
+</style>
+
+<div class="hero_area">
+    <div class="bg-box">
+        <img src="~/assets/images/background/hero-bg.jpg" alt="">
+    </div>
+</div>
+
+<!-- header section strats -->
+<header class="header_section">
+    <div class="container">
+        <nav class="navbar navbar-expand-lg custom_nav-container ">
+            <a class="navbar-brand" href="about.html">
+                <span>
+                    Feane
+                </span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class=""> </span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto">
+
+                    @await Component.InvokeAsync("MenuTop");
+
+                </ul>
+
+                <div class="user_option d-flex align-items-center">
+
+                    <!-- CART -->
+                    <a class="cart_link" href="#">
+                        <svg version="1.1" viewBox="0 0 456.029 456.029">
+                            <g>
+                                <path d="M345.6,338.862c-29.184,0-53.248,23.552-53.248,53.248c0,29.184,23.552,53.248,53.248,53.248z" />
+                                <path d="M439.296,84.91H112.64l-5.12-34.304
+C104.448,27.566,84.992,10.67,61.952,10.67H20.48
+C9.216,10.67,0,19.886,0,31.15c0,11.264,9.216,20.48,20.48,20.48h41.472
+l31.744,216.064c4.096,27.136,27.648,47.616,55.296,47.616h212.992
+c26.624,0,49.664-18.944,55.296-45.056l33.28-166.4z" />
+                            </g>
+                        </svg>
+                    </a>
+
+                    <!-- SEARCH -->
+                    <form class="form-inline">
+                        <button class="btn nav_search-btn" type="submit">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </form>
+
+                    @if (string.IsNullOrEmpty(userName))
+                    {
+                        <!-- CHƯA ĐĂNG NHẬP -->
+                        <a href="/Account/Login" class="order_online">
+                            Đăng nhập
+                        </a>
+                    }
+                    else
+                    {
+                        <!-- ĐÃ ĐĂNG NHẬP -->
+                        <div class="user-dropdown">
+                            <button class="user-btn" id="userToggle">
+                                <i class="fa fa-user"></i>
+                                <span>@userName</span>
+                                <i class="fa fa-caret-down"></i>
+                            </button>
+
+                            <ul class="dropdown-menu" id="userMenu">
+                                <li><a href="/Booking/MyBooking">📋 Đặt bàn của tôi</a></li>
+                                <li><a href="/Order/MyOrders">🛒 Đơn hàng</a></li>
+                                <li><a href="/Account/Profile">⚙️ Thông tin cá nhân</a></li>
+                                <li class="divider"></li>
+                                <li><a href="/Account/Logout">🚪 Đăng xuất</a></li>
+                            </ul>
+                        </div>
+                    }
+                </div>
+            </div>
+
+        </nav>
+    </div>
+</header>
+<!-- end header section -->
+
+<!-- slider section -->
+<section class="slider_section ">
+    <div id="customCarousel1" class="carousel slide" data-ride="carousel">
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-7 col-lg-6">
+                            <div class="detail-box">
+                                <h1>Fast Food Restaurant</h1>
+                                <p>
+                                    Với đội ngũ đầu bếp giàu kinh nghiệm cùng nguồn nguyên liệu chất lượng,
+                                    chúng tôi cam kết mang đến cho bạn những món ăn nhanh chuẩn vị, an toàn và đầy cảm hứng.
+                                </p>
+                                <div class="btn-box">
+                                    <a href="" class="btn1">Order Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- end slider section -->
+
+
+<div class="container">
+
+    <!-- ===== BÀI VIẾT ===== -->
+    <div class="post-detail">
+        <img class="post-image"
+             src="@Url.Content("~/assets/images/" + Model.Image)"
+             alt="@Model.Title">
+
+        <h1 class="post-title" style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif">
+            @(Model.Title)
+        </h1>
+
+
+        <div class="post-content">
+            <p>
+                @Model?.Detail
+            </p>
+        </div>
+    </div>
+@{
+    var reactions = ViewBag.ReactionCount as Dictionary<string, int>
+    ?? new Dictionary<string, int>();
+}
+
+    <div class="reactions" style="margin:15px 0">
+        <span>👍 @(reactions.ContainsKey("Like") ? reactions["Like"] : 0)</span>
+        <span>❤️ @(reactions.ContainsKey("Love") ? reactions["Love"] : 0)</span>
+        <span>😮 @(reactions.ContainsKey("Wow") ? reactions["Wow"] : 0)</span>
+    </div>
+@{
+    var userReaction = ViewBag.UserReaction as BlogReaction;
+}
+
+    <div class="reaction-buttons">
+
+        <form asp-controller="Blog" asp-action="React" method="post">
+            @Html.AntiForgeryToken()
+            <input type="hidden" name="blogId" value="@Model.BlogId" />
+            <input type="hidden" name="type" value="Like" />
+            <button type="submit"
+                    class="reaction-btn @(userReaction?.ReactionType == "Like" ? "active-reaction" : "")">
+                👍 Like
+            </button>
+        </form>
+
+        <form asp-controller="Blog" asp-action="React" method="post">
+            @Html.AntiForgeryToken()
+            <input type="hidden" name="blogId" value="@Model.BlogId" />
+            <input type="hidden" name="type" value="Love" />
+            <button type="submit"
+                    class="reaction-btn @(userReaction?.ReactionType == "Love" ? "active-reaction" : "")">
+                ❤️ Love
+            </button>
+        </form>
+
+        <form asp-controller="Blog" asp-action="React" method="post">
+            @Html.AntiForgeryToken()
+            <input type="hidden" name="blogId" value="@Model.BlogId" />
+            <input type="hidden" name="type" value="Wow" />
+            <button type="submit"
+                    class="reaction-btn @(userReaction?.ReactionType == "Wow" ? "active-reaction" : "")">
+                😮 Wow
+            </button>
+        </form>
+
+    </div>
+
+
+
+
+    <!-- ===== BÌNH LUẬN ===== -->
+    <div class="comments">
+        <h3>Bình luận</h3>
+
+        <!-- Danh sách bình luận -->
+        <div class="comment-list">
+            @{
+                var comments = ViewBag.Comments as List<BlogComment>;
+            }
+
+            @if (comments != null && comments.Any())
+            {
+                foreach (var c in comments)
+                {
+                    <div class="comment-item">
+                        <img class="comment-avatar" src="https://i.pravatar.cc/100">
+                        <div class="comment-content">
+                            <h5>@c.Account.UserName</h5>
+                            <small>@(((DateTime)c.CreatedDate).ToString("dd'/'MM'/'yyyy HH':'mm"))</small>
+                            <p>@c.Content</p>
+                        </div>
+                    </div>
+                }
+            }
+            else
+            {
+                <p>Chưa có bình luận nào.</p>
+            }
+        </div>
+
+        @if (User.Identity.IsAuthenticated)
+             {
+        <form asp-controller="Blog"
+              asp-action="AddComment"
+              method="post"
+              class="comment-form">
+
+            @Html.AntiForgeryToken()
+
+            <input type="hidden" name="blogId" value="@Model.BlogId" />
+
+            <textarea name="content"
+                  placeholder="Nhập bình luận của bạn..."
+                  required></textarea>
+
+            <button type="submit">Gửi bình luận</button>
+        </form>
+}
+else
+{
+        <a href="/Account/Login" class="btn btn-warning">
+            Đăng nhập để bình luận
+        </a>
+}
+
+
+
+
+    <!-- ===== BÀI VIẾT LIÊN QUAN ===== -->
+    <div class="related-posts">
+        <h3>Bài viết liên quan</h3>
+
+        <div class="related-grid">
+            <div class="related-item">
+                <img src="https://picsum.photos/300/200?1">
+                <h4>Quản lý người dùng ASP.NET</h4>
+            </div>
+
+            <div class="related-item">
+                <img src="https://picsum.photos/300/200?2">
+                <h4>JS Grid CRUD thực tế</h4>
+            </div>
+
+            <div class="related-item">
+                <img src="https://picsum.photos/300/200?3">
+                <h4>Thiết kế Admin Dashboard</h4>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script>
+        let reactions = {
+        like: 0,
+        love: 0,
+        wow: 0
+    };
+
+    function react(type) {
+        reactions[type]++;
+        document.getElementById(type + "Count").innerText = reactions[type];
+    }
+
+</script>

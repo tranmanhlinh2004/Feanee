@@ -1,0 +1,389 @@
+﻿@model List<ProductListVM>
+@{
+    ViewData["Title"] = "Quản lý sản phẩm";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+<style>
+    /* ================== BASE ================== */
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background: #f4f6f9;
+        margin: 0;
+        padding: 20px;
+    }
+
+    h2 {
+        margin-bottom: 15px;
+    }
+
+    /* ================== TABLE ================== */
+    #productTable {
+        width: 100%;
+        border-collapse: collapse;
+        background: #fff;
+        table-layout: fixed;
+    }
+
+        #productTable th,
+        #productTable td {
+            padding: 12px;
+            border-bottom: 1px solid #eee;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        #productTable th {
+            background: #343a40;
+            color: #fff;
+        }
+
+            #productTable th:first-child,
+            #productTable td:first-child {
+                width: 90px;
+            }
+
+    /* ================== PRODUCT IMAGE ================== */
+    .product-img {
+        width: 60px;
+        height: 60px;
+        object-fit: cover;
+        border-radius: 6px;
+        display: block;
+        margin: 0 auto;
+    }
+
+    /* ================== ACTION ICONS ================== */
+    .actions i {
+        cursor: pointer;
+        margin: 0 6px;
+        font-size: 18px;
+        transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+        .actions i:hover {
+            transform: scale(1.2);
+            opacity: 0.85;
+        }
+
+    .view {
+        color: #0dcaf0;
+    }
+
+    .edit {
+        color: #ffc107;
+    }
+
+    .delete {
+        color: #dc3545;
+    }
+
+    /* ================== MODAL ================== */
+    .modal {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,0.5);
+        z-index: 1000;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* Modal container */
+    .modal-content {
+        background: #fff;
+        width: 600px;
+        max-width: 95%;
+        max-height: auto; /* chống tràn */
+        overflow-y: auto; /* scroll nội dung */
+        padding: 20px;
+        border-radius: 8px;
+    }
+
+    /* IMAGE PREVIEW */
+    .image-preview {
+        width: 100%;
+        max-height: 440px; /* Giới hạn vùng xem */
+        margin-bottom: 15px;
+        background: #f8f9fa;
+        border-radius: 6px;
+        overflow: auto; /* 🔥 cho phép scroll nếu ảnh cao */
+        text-align: center;
+    }
+
+        /* Ảnh sản phẩm trong modal */
+        .image-preview img {
+            width: auto; /* 🔥 KHÔNG ép width */
+            height: 550px; /* 🔥 KHÔNG ép height */
+            max-width: 100%;
+            display: inline-block;
+        }
+
+
+    /* ================== FORM ================== */
+    .modal-content label {
+        font-weight: 600;
+        display: block;
+        margin-top: 10px;
+    }
+
+    .modal-content input,
+    .modal-content textarea {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+    }
+
+    /* ================== MODAL FOOTER ================== */
+    .modal-footer {
+        text-align: right;
+        margin-top: 15px;
+    }
+
+    button {
+        padding: 8px 14px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+
+    .btn-close {
+        background: #6c757d;
+        color: #fff;
+    }
+
+    .btn-save {
+        background: #28a745;
+        color: #fff;
+    }
+
+    #productTable tbody tr:hover {
+        background: #f8f9fa;
+    }
+
+</style>
+
+
+<h2>Quản lý sản phẩm</h2>
+
+<table id="productTable">
+    <thead>
+        <tr>
+            <th>Ảnh</th>
+            <th>Tên sản phẩm</th>
+            <th>Danh mục</th>
+            <th>Giá</th>
+            <th>Hiển thị</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<!-- MODAL -->
+<div class="modal" id="productModal">
+    <div class="modal-content">
+        <h3 id="modalTitle"></h3>
+        <div class="image-preview">
+            <img id="modalImage" />
+        </div>
+
+
+        <label>Tên sản phẩm</label>
+        <input id="nameInput">
+
+        <label>Danh mục</label>
+        <input id="categoryInput">
+
+        <label>Giá</label>
+        <input id="priceInput" type="number">
+
+        <label>Mô tả</label>
+        <textarea id="descInput"></textarea>
+
+        <label>Ảnh sản phẩm</label>
+        <input type="file" id="imageInput">
+        <label>
+            <input type="checkbox" id="activeInput">
+            Hiển thị sản phẩm
+        </label>
+
+        <div class="modal-footer">
+            <button class="btn-close" onclick="closeModal()">Đóng</button>
+            <button id="saveBtn" class="btn-save" onclick="saveProduct()">Lưu</button>
+
+        </div>
+    </div>
+</div>
+<link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+       <script>
+    /* ================== BIẾN TOÀN CỤC ================== */
+    let products = [];
+    let currentIndex = null;
+
+    /* ================== LOAD PRODUCTS ================== */
+    function loadProducts() {
+        fetch('/Admin/ProductManager/GetProducts')
+            .then(res => res.json())
+            .then(data => {
+                products = data;
+                renderTable();
+            })
+            .catch(err => console.error("Load products error:", err));
+    }
+        function getImageUrl(imageName) {
+        return `/assets/images/${imageName}`;
+    }
+    /* ================== RENDER TABLE ================== */
+    function renderTable() {
+        const tbody = document.querySelector("#productTable tbody");
+        tbody.innerHTML = "";
+
+        products.forEach((p, i) => {
+            tbody.innerHTML += `
+                <tr>
+                    <td>
+                        <img class="product-img" src="/assets/images/${p.image}">
+
+
+
+                    </td>
+                    <td>${p.productName}</td>
+                    <td>${p.categoryName}</td>
+                    <td>${Number(p.price).toLocaleString()} đ</td>
+                    <td>
+                        <input type="checkbox" disabled ${p.isActive ? "checked" : ""}>
+                    </td>
+                    <td class="actions">
+                        <i class="fa-solid fa-eye view"
+                           title="Xem chi tiết"
+                           onclick="viewProduct(${i})"></i>
+
+                        <i class="fa-solid fa-pen-to-square edit"
+                           title="Sửa sản phẩm"
+                           onclick="editProduct(${i})"></i>
+
+                        <i class="fa-solid fa-trash delete"
+                           title="Xóa sản phẩm"
+                           onclick="deleteProduct(${i})"></i>
+                    </td>
+                </tr>
+            `;
+        });
+    }
+
+    /* ================== VIEW PRODUCT ================== */
+    function viewProduct(i) {
+        const p = products[i];
+        currentIndex = i;
+
+        openModal("Xem chi tiết sản phẩm", true);
+
+        modalImage.src = `/assets/images/${p.image}`;
+
+        nameInput.value = p.productName;
+        categoryInput.value = p.categoryName;
+        priceInput.value = p.price;
+        descInput.value = p.description ?? "";
+        activeInput.checked = p.isActive;
+    }
+
+    /* ================== EDIT PRODUCT ================== */
+    function editProduct(i) {
+        currentIndex = i;
+        const p = products[i];
+
+        openModal("Sửa sản phẩm", false);
+
+        modalImage.src = `/assets/images/${p.image}`;
+
+        nameInput.value = p.productName;
+        categoryInput.value = p.categoryName;
+        priceInput.value = p.price;
+        descInput.value = p.description ?? "";
+        activeInput.checked = p.isActive;
+
+        loadCategories(p.categoryId); // nếu chưa có thì báo em
+    }
+
+    /* ================== SAVE PRODUCT ================== */
+        function saveProduct() {
+        const p = products[currentIndex];
+        const formData = new FormData();
+
+        formData.append("ProductId", p.productId);
+        formData.append("ProductName", nameInput.value);
+        formData.append("Price", priceInput.value);
+        formData.append("IsActive", activeInput.checked);
+
+        formData.append("Description", descInput.value);
+
+        if (categoryInput.value) {
+            formData.append("CategoryId", categoryInput.value);
+        }
+
+        if (imageInput.files.length > 0) {
+            formData.append("ImageFile", imageInput.files[0]);
+        }
+
+        fetch('/Admin/ProductManager/Update', {
+            method: 'POST',
+            body: formData
+        })
+        .then(res => {
+            if (!res.ok) throw new Error("Update failed");
+            closeModal();
+            loadProducts();
+        })
+        .catch(err => console.error(err));
+    }
+
+
+    /* ================== DELETE PRODUCT ================== */
+    function deleteProduct(i) {
+        if (!confirm("Xóa sản phẩm này?")) return;
+
+        fetch(`/Admin/ProductManager/Delete?id=${products[i].productId}`, {
+            method: "DELETE"
+        })
+        .then(() => loadProducts())
+        .catch(err => console.error("Delete error:", err));
+    }
+
+    /* ================== MODAL ================== */
+    function openModal(title, readOnly) {
+        document.getElementById("modalTitle").innerText = title;
+        document.getElementById("saveBtn").style.display = readOnly ? "none" : "inline-block";
+
+        document.querySelectorAll(
+            "#productModal input, #productModal textarea, #productModal select"
+        ).forEach(el => el.disabled = readOnly);
+
+        document.getElementById("productModal").style.display = "flex";
+        document.getElementById("saveBtn").disabled = readOnly;
+
+    }
+
+    function closeModal() {
+        document.getElementById("productModal").style.display = "none";
+    }
+
+    /* ================== IMAGE PREVIEW ================== */
+    imageInput.onchange = () => {
+        const file = imageInput.files[0];
+        if (!file) return;
+
+        const reader = new FileReader();
+        reader.onload = e => modalImage.src = e.target.result;
+        reader.readAsDataURL(file);
+    };
+
+    /* ================== INIT ================== */
+    loadProducts();
+</script>
+
+

@@ -1,0 +1,649 @@
+﻿
+@using Microsoft.AspNetCore.Http
+@using System.Security.Claims
+@{
+    var isLogin = User.Identity.IsAuthenticated;
+    var userName = User.Identity.Name;
+    var role = User.FindFirstValue(ClaimTypes.Role);
+}
+
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: #f5f1eb;
+    }
+
+    .hero_area {
+        height: auto !important;
+        min-height: auto !important;
+        padding-bottom: 0 !important;
+    }
+
+    .bg-box img {
+        height: 400px; /* chiều cao background slider */
+        object-fit: fill;
+    }
+    /* Hero banner */
+    .hero {
+        position: relative;
+        height: 350px;
+        background: url('https://hoanghamobile.com/tin-tuc/wp-content/uploads/2024/04/anh-ha-noi.jpg') ;
+        filter: grayscale(40%);
+    }
+
+        .hero .overlay {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: rgba(255,255,255,0.5);
+        }
+
+    .hero-content {
+        position: absolute;
+        bottom: 60px;
+        width: 100%;
+        text-align: center;
+        color: #4b2f1d;
+    }
+
+        .hero-content h1 {
+            font-size: 60px;
+            margin: 0;
+            font-weight: 900;
+        }
+
+        .hero-content p {
+            font-size: 22px;
+            margin-top: 10px;
+        }
+
+    /* About section layout */
+    .about-section {
+        display: flex;
+        justify-content: space-between;
+        padding: 60px 120px;
+    }
+
+    .about-left {
+        width: 50%;
+    }
+
+        .about-left h2 {
+            font-size: 30px;
+            font-weight: 800;
+            color: #7b3f22;
+        }
+
+        .about-left h3 {
+            font-size: 18px;
+            color: #444;
+        }
+
+        .about-left p {
+            line-height: 1.7;
+            font-size: 16px;
+            color: #333;
+        }
+
+    /* Slideshow */
+    .about-right {
+        width: 45%;
+    }
+
+    .slider {
+        position: relative;
+        width: 100%;
+        height: 380px;
+        overflow: hidden;
+        border-radius: 12px;
+    }
+
+    .slide {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: none;
+    }
+
+        .slide.active {
+            display: block;
+        }
+
+    .dots {
+        text-align: center;
+        margin-top: 12px;
+    }
+
+    .dot {
+        height: 12px;
+        width: 12px;
+        margin: 5px;
+        display: inline-block;
+        background: #c4b4a6;
+        border-radius: 50%;
+        cursor: pointer;
+    }
+
+        .dot.active {
+            background: #7b3f22;
+        }
+    /* GALLERY SECTION */
+    .gallery-section {
+        text-align: center;
+        padding: 50px 0 80px;
+    }
+
+    .gallery-title {
+        font-size: 32px;
+        color: #5e3e2f;
+        font-weight: 800;
+        margin-bottom: 35px;
+    }
+
+    .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        grid-gap: 12px;
+        width: 80%;
+        margin: auto;
+    }
+
+        .gallery-grid img {
+            width: 100%;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+            .gallery-grid img:hover {
+                transform: scale(1.03);
+            }
+
+    /* small note */
+    .gallery-note {
+        margin-top: 15px;
+        font-style: italic;
+        color: #444;
+    }
+
+    /* PREVIEW POPUP */
+    .preview {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.8);
+        backdrop-filter: blur(3px);
+        display: none;
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+    }
+
+        .preview img {
+            max-width: 70%;
+            max-height: 80%;
+            border-radius: 10px;
+            box-shadow: 0 0 20px #000;
+        }
+
+    .user-dropdown {
+        position: relative;
+    }
+
+    .user-btn {
+        background: transparent;
+        border: none;
+        color: #fff;
+        font-weight: 600;
+        cursor: pointer;
+        padding: 8px 14px;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        cursor: pointer;
+        padding: 8px 12px;
+        border-radius: 25px;
+        transition: background 0.3s ease;
+    }
+
+        .user-btn i {
+            font-size: 14px;
+        }
+
+        .user-btn:hover {
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+    .dropdown-menu {
+        position: absolute;
+        top: 120%;
+        right: 0;
+        min-width: 220px;
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        list-style: none;
+        padding: 10px 0;
+        display: none;
+        z-index: 9999;
+        animation: dropdownFade 0.25s ease;
+    }
+
+        .dropdown-menu.show {
+            display: block;
+        }
+
+        .dropdown-menu li a {
+            display: block;
+            padding: 10px 18px;
+            color: #333;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background 0.25s ease, color 0.25s ease;
+        }
+
+            .dropdown-menu li a:hover {
+                background: #f6f6f6;
+                color: #ffbe33;
+            }
+
+    .divider {
+        height: 1px;
+        background: #eee;
+        margin: 6px 0;
+    }
+
+    .cart-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,.4);
+        display: none;
+        z-index: 998;
+    }
+
+        .cart-overlay.active {
+            display: block;
+        }
+
+    .cart-sidebar {
+        position: fixed;
+        top: 0;
+        right: -380px;
+        width: 360px;
+        height: 100%;
+        background: #fff;
+        z-index: 999;
+        display: flex;
+        flex-direction: column;
+        transition: .3s ease;
+    }
+
+        .cart-sidebar.active {
+            right: 0;
+        }
+
+    .cart-header, .cart-footer {
+        padding: 16px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .cart-footer {
+        border-top: 1px solid #eee;
+    }
+
+    .cart-body {
+        flex: 1;
+        padding: 16px;
+        overflow-y: auto;
+    }
+
+    .cart-item {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 12px;
+    }
+
+        .cart-item img {
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+        }
+
+    .cart-remove {
+        cursor: pointer;
+        color: red;
+        font-size: 13px;
+    }
+
+    .cart-badge {
+        position: absolute;
+        top: -6px;
+        right: -6px;
+        background: red;
+        color: #fff;
+        font-size: 11px;
+        border-radius: 50%;
+        padding: 2px 6px;
+    }
+
+</style>
+
+<div class="bg-box">
+    <img src="~/assets/images/background/hero-bg.jpg" alt="">
+</div>
+<!-- header section strats -->
+<header class="header_section">
+    <div class="container">
+        <nav class="navbar navbar-expand-lg custom_nav-container ">
+            <a class="navbar-brand" href="about.html">
+                <span>
+                    Feane
+                </span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class=""> </span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto">
+
+                    @await Component.InvokeAsync("MenuTop");
+
+                </ul>
+
+                <div class="user_option d-flex align-items-center">
+
+                    <!-- CART -->
+                    <a class="cart_link" href="javascript:void(0)" id="openCart">
+
+                        <svg version="1.1" viewBox="0 0 456.029 456.029">
+                            <g>
+                                <path d="M345.6,338.862c-29.184,0-53.248,23.552-53.248,53.248c0,29.184,23.552,53.248,53.248,53.248z" />
+                                <path d="M439.296,84.91H112.64l-5.12-34.304
+C104.448,27.566,84.992,10.67,61.952,10.67H20.48
+C9.216,10.67,0,19.886,0,31.15c0,11.264,9.216,20.48,20.48,20.48h41.472
+l31.744,216.064c4.096,27.136,27.648,47.616,55.296,47.616h212.992
+c26.624,0,49.664-18.944,55.296-45.056l33.28-166.4z" />
+                            </g>
+                        </svg>
+
+                        <span id="cartBadge" class="cart-badge">0</span>
+                    </a>
+
+                    <!-- SEARCH -->
+                    <form class="form-inline">
+                        <button class="btn nav_search-btn" type="submit">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </form>
+
+                    @if (string.IsNullOrEmpty(userName))
+                    {
+                        <!-- CHƯA ĐĂNG NHẬP -->
+                        <a href="/Account/Login" class="order_online">
+                            Đăng nhập
+                        </a>
+                    }
+                    else
+                    {
+                        <!-- ĐÃ ĐĂNG NHẬP -->
+                        <div class="user-dropdown">
+                            <button class="user-btn" id="userToggle">
+                                <i class="fa fa-user"></i>
+                                <span>@userName</span>
+                                <i class="fa fa-caret-down"></i>
+                            </button>
+
+                            <ul class="dropdown-menu" id="userMenu">
+                                <li><a href="/Booking/MyBooking">📋 Đặt bàn của tôi</a></li>
+                                <li><a href="/Order/MyOrders">🛒 Đơn hàng</a></li>
+                                <li><a href="/Account/Profile">⚙️ Thông tin cá nhân</a></li>
+                                <li class="divider"></li>
+                                <li><a href="/Account/Logout">🚪 Đăng xuất</a></li>
+                            </ul>
+                        </div>
+                    }
+                </div>
+            </div>
+
+        </nav>
+    </div>
+</header>
+<!-- end header section -->
+<!-- Overlay -->
+<div id="cartOverlay" class="cart-overlay"></div>
+
+<!-- Sidebar Cart -->
+<div id="cartSidebar" class="cart-sidebar">
+    <div class="cart-header">
+        <h5>GIỎ HÀNG</h5>
+        <span class="close-cart" id="closeCart">&times;</span>
+    </div>
+
+    <div class="cart-body" id="cartItems">
+        <!-- JS render sản phẩm ở đây -->
+    </div>
+
+    <div class="cart-footer">
+        <div class="cart-total">
+            <span>TỔNG TIỀN:</span>
+            <strong id="cartTotal">0đ</strong>
+        </div>
+
+        <a href="/Cart" class="btn btn-outline-dark w-100 mb-2">
+            XEM GIỎ HÀNG
+        </a>
+        <a href="/Checkout" class="btn btn-dark w-100">
+            THANH TOÁN
+        </a>
+    </div>
+</div>
+
+
+
+</div>
+<!-- Background banner -->
+<section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+        <h1>VỀ CHÚNG TÔI</h1>
+        <p>Feane</p>
+    </div>
+</section>
+
+<!-- Content section -->
+<section class="about-section">
+
+    <div class="about-left">
+        <h2>FEANE – CƠM NGON TRÒN VỊ</h2>
+        <h3>Nhà hàng cơm Việt, quán cơm gia đình ngon tại Hà Nội.</h3>
+
+        <p>
+            Tại Feane, triết lý của chúng tôi rất đơn giản: chia sẻ hương vị và văn hóa thưởng thức cơm Việt
+            tới tất cả mọi người. Chúng tôi làm điều này bằng việc sử dụng nguồn nguyên liệu tươi sạch nhất,
+            và chế biến chúng qua đôi tay của những người đầu bếp tận tâm.
+        </p>
+        <p>
+            Không gian tại nhà hàng cơm Vị An được lấy cảm hứng từ những giá trị truyền thống của Việt Nam
+            kết hợp với những thứ hiện đại để tạo nên một cảm giác xưa cũ kết hợp cùng những thứ mới mẻ.
+        </p>
+        <p>
+            Với chủ đạo là gỗ và cây, những thứ gắn liền nhất với thiên nhiên sẽ khiến trải nghiệm dùng bữa
+            thực sự khác biệt!
+        </p>
+    </div>
+
+    <!-- Slideshow -->
+    <div class="about-right">
+        <div class="slider">
+            <img src="https://static1.squarespace.com/static/5919f7bfd2b857811c061c2f/5b48dc71575d1f410fbd6257/5bab4033a4222f990f694994/1681385446001/long-bien-bridge-hanoi.jpg?format=1500w&utm_source=chatgpt.com" class="slide active">
+            <img src="https://izitour.com/media/blog/long-bien-bridge-hanoi-vietnam.webp?utm_source=chatgpt.com" class="slide">
+            <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/14/49/4e/c9/c-u-long-bien.jpg?h=-1&s=1&w=1200&utm_source=chatgpt.com" class="slide">
+
+            <div class="dots">
+                <span class="dot active" onclick="changeSlide(0)"></span>
+                <span class="dot" onclick="changeSlide(1)"></span>
+                <span class="dot" onclick="changeSlide(2)"></span>
+            </div>
+        </div>
+    </div>
+
+</section>
+<!-- GALLERY SECTION -->
+<section class="gallery-section">
+    <h2 class="gallery-title">Một số hình ảnh liên quan</h2>
+
+    <div class="gallery-grid">
+        <img src="https://statics.vinpearl.com/dia-diem-chup-anh-dep-o-ha-noi-1_1680675425.jpg" onclick="openPreview(this)">
+        <img src="https://hoanghamobile.com/tin-tuc/wp-content/uploads/2024/04/anh-ha-noi-17.jpg" onclick="openPreview(this)">
+        <img src="https://cdn-media.sforum.vn/storage/app/media/thanhhuyen/%E1%BA%A3nh%20ph%E1%BB%91%20c%E1%BB%95%20h%C3%A0%20n%E1%BB%99i/1/anh-pho-co-ha-noi-9.jpg" onclick="openPreview(this)">
+        <img src="img/g4.jpg" onclick="openPreview(this)">
+        <img src="img/g5.jpg" onclick="openPreview(this)">
+        <img src="img/g6.jpg" onclick="openPreview(this)">
+        <img src="img/g7.jpg" onclick="openPreview(this)">
+        <img src="img/g8.jpg" onclick="openPreview(this)">
+        <img src="img/g9.jpg" onclick="openPreview(this)">
+        <img src="img/g10.jpg" onclick="openPreview(this)">
+    </div>
+
+    <p class="gallery-note">
+        Quý khách vui lòng Click Ảnh để xem rõ chi tiết hơn
+    </p>
+</section>
+
+<!-- POPUP PREVIEW -->
+<div id="previewBox" class="preview" onclick="closePreview()">
+    <img id="previewImg">
+</div>
+
+<script>
+          const sidebar = document.getElementById("cartSidebar");
+    const overlay = document.getElementById("cartOverlay");
+    const cartItemsEl = document.getElementById("cartItems");
+    const cartTotalEl = document.getElementById("cartTotal");
+    const cartBadgeEl = document.getElementById("cartBadge");
+
+    /* ======================
+       OPEN / CLOSE SIDEBAR
+    ====================== */
+    document.getElementById("openCart")?.addEventListener("click", () => {
+        sidebar.classList.add("active");
+        overlay.classList.add("active");
+        loadCart();
+    });
+
+    document.getElementById("closeCart")?.addEventListener("click", closeCart);
+    overlay?.addEventListener("click", closeCart);
+
+    function closeCart() {
+        sidebar.classList.remove("active");
+        overlay.classList.remove("active");
+    }
+
+    /* ======================
+       LOAD MINI CART
+    ====================== */
+        function loadCart() {
+        fetch("/Cart/GetMiniCart")
+            .then(res => res.json())
+            .then(data => {
+
+                // ❌ Chưa đăng nhập
+                if (!data.isLogin) {
+                    cartItemsEl.innerHTML = "<p>Vui lòng đăng nhập</p>";
+                    cartTotalEl.innerText = "0đ";
+                    cartBadgeEl.style.display = "none";
+                    return;
+                }
+
+                // ✅ Đã login nhưng giỏ trống
+                if (data.items.length === 0) {
+                    cartItemsEl.innerHTML = "<p>Giỏ hàng trống</p>";
+                    cartTotalEl.innerText = "0đ";
+                    cartBadgeEl.style.display = "none";
+                    return;
+                }
+
+                // ✅ Có sản phẩm
+                let html = "";
+                data.items.forEach(i => {
+                    html += `
+                    <div class="cart-item">
+                        <img src="${i.image}" />
+                        <div style="flex:1">
+                            <strong>${i.name}</strong>
+                            <div>${i.quantity} x ${i.price.toLocaleString()}đ</div>
+                        </div>
+                    </div>`;
+                });
+
+                cartItemsEl.innerHTML = html;
+                cartTotalEl.innerText = data.totalPrice.toLocaleString() + "đ";
+
+                cartBadgeEl.innerText = data.totalQuantity;
+                cartBadgeEl.style.display = "block";
+            })
+            .catch(err => {
+                console.error("MiniCart error:", err);
+                cartItemsEl.innerHTML = "<p>Lỗi tải giỏ hàng</p>";
+                cartTotalEl.innerText = "0đ";
+            });
+    }
+
+
+    let index = 0;
+    const slides = document.querySelectorAll(".slide");
+    const dots = document.querySelectorAll(".dot");
+
+    function showSlide(n) {
+        slides.forEach(s => s.classList.remove("active"));
+        dots.forEach(d => d.classList.remove("active"));
+
+        slides[n].classList.add("active");
+        dots[n].classList.add("active");
+
+        index = n;
+    }
+
+    function changeSlide(n) {
+        showSlide(n);
+    }
+
+    setInterval(() => {
+        index = (index + 1) % slides.length;
+        showSlide(index);
+    }, 4000);
+
+
+        function openPreview(img) {
+        document.getElementById("previewImg").src = img.src;
+        document.getElementById("previewBox").style.display = "flex";
+    }
+
+    function closePreview() {
+        document.getElementById("previewBox").style.display = "none";
+    }
+         const userToggle = document.getElementById("userToggle");
+    const userMenu = document.getElementById("userMenu");
+
+    if (userToggle && userMenu) {
+        userToggle.addEventListener("click", function (e) {
+            e.stopPropagation();
+            userMenu.classList.toggle("show");
+        });
+
+        document.addEventListener("click", function () {
+            userMenu.classList.remove("show");
+        });
+    }
+</script>
+

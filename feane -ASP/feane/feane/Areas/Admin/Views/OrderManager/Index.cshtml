@@ -1,0 +1,131 @@
+﻿@model List<feane.Models.ViewModels.OrderListVM>
+
+@{
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<div class="card-body">
+    <h4 class="card-title">Quản lý đơn hàng</h4>
+
+    <div class="table-responsive">
+        <table class="table table-responsive-sm table-bordered">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>TÊN ĐƠN HÀNG</th>
+                    <th>TRẠNG THÁI</th>
+                    <th>NGÀY ĐẶT</th>
+                    <th>TỔNG TIỀN</th>
+                    <th>HÀNH ĐỘNG</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.OrderId</td>
+                        <td>@item.OrderCode</td>
+                        <td>
+                            @if (item.OrderStatus == 1)
+                            {
+                                <span class="badge badge-primary">New</span>
+                            }
+                            else if (item.OrderStatus == 2)
+                            {
+                                <span class="badge badge-success">Paid</span>
+                            }
+                            else
+                            {
+                                <span class="badge badge-danger">Completed</span>
+                            }
+                        </td>
+                        <td>@item.OrderDate?.ToString("dd/MM/yyyy")</td>
+                        <td>@item.TotalAmount?.ToString("N0") đ</td>
+                        <td>
+                            <button class="btn btn-sm btn-info"
+                                    data-toggle="modal"
+                                    data-target="#orderDetailModal"
+                                    onclick="loadOrderDetail(@item.OrderId)">
+                                Xem chi tiết
+                            </button>
+
+                        </td>
+                    </tr>
+                }
+            </tbody>
+
+        </table>
+    </div>
+</div>
+
+<!-- ================= MODAL CHI TIẾT ĐƠN HÀNG ================= -->
+<div class="modal fade" id="orderDetailModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Chi tiết đơn hàng</h5>
+                <button type="button" class="close" data-dismiss="modal">
+                    <span>&times;</span>
+                </button>
+            </div>
+
+            <div class="modal-body">
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th>Sản phẩm</th>
+                            <th>Số lượng</th>
+                            <th>Giá</th>
+                            <th>Thành tiền</th>
+                        </tr>
+                    </thead>
+                    <tbody id="orderDetailBody"></tbody>
+                </table>
+
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">
+                    Đóng
+                </button>
+                <button type="button" class="btn btn-success" data-dismiss="modal">
+                    Xuất hóa đơn
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+<script>
+           function loadOrderDetail(orderId) {
+        $.get('@Url.Action("GetOrderDetail", "OrderManager", new { area = "Admin" })',
+            { id: orderId },
+            function (data) {
+
+                console.log("Order detail:", data); // 👈 DEBUG
+
+                let html = '';
+                data.forEach(item => {
+                    html += `
+                        <tr>
+                            <td>${item.productName}</td>
+                            <td>${item.quantity}</td>
+                            <td>${item.price.toLocaleString()} đ</td>
+                            <td>${item.totalPrice.toLocaleString()} đ</td>
+                        </tr>`;
+                });
+
+                $('#orderDetailBody').html(html);
+            }
+        );
+    }
+
+
+</script>
+
+

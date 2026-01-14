@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "ChatbotController",
+    "Method": "Ask",
+    "RelativePath": "api/chatbot/ask",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "feane.DTOs.ChatRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

@@ -1,0 +1,419 @@
+﻿
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <!-- Basic -->
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <!-- Mobile Metas -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <!-- Site Metas -->
+    <meta name="keywords" content="" />
+    <meta name="description" content="" />
+    <meta name="author" content="" />
+    <link rel="shortcut icon" href="~/assets/images/favicon.png" type="">
+
+    <title> Feane </title>
+
+    <!-- bootstrap core css -->
+    <link rel="stylesheet" type="text/css" href="~/assets/css/bootstrap.css" />
+
+    <!--owl slider stylesheet -->
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+    <!-- nice select  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-select.min.css" integrity="sha512-CruCP+TD3yXzlvvijET8wV5WxxEh5H8P4cmz0RFbKK6FlZ2sYl3AEsKlLPHbniXKSrDdFewhbmBK5skbdsASbQ==" crossorigin="anonymous" />
+    <!-- font awesome style -->
+    <link href="~/assets/css/font-awesome.min.css" rel="stylesheet" />
+
+    <!-- Custom styles for this template -->
+    <link href="~/assets/css/style.css" rel="stylesheet" />
+    <!-- responsive style -->
+    <link href="~/assets/css/responsive.css" rel="stylesheet" />
+
+    <style>
+        /* Chatbot toggle button */
+        #chatbot-toggle {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 55px;
+            height: 55px;
+            background: #ffbe33;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 22px;
+            cursor: pointer;
+            z-index: 9999;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+        }
+
+        /* Chatbot box */
+        #chatbot-box {
+            position: fixed;
+            bottom: 90px;
+            right: 20px;
+            width: 320px;
+            height: 420px;
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.25);
+            display: none;
+            flex-direction: column;
+            z-index: 9999;
+        }
+
+        /* Header */
+        .chatbot-header {
+            background: #ffbe33;
+            color: #fff;
+            padding: 12px 15px;
+            border-radius: 15px 15px 0 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Messages */
+        .chatbot-messages {
+            flex: 1;
+            padding: 12px;
+            overflow-y: auto;
+            font-size: 14px;
+        }
+
+        .bot-msg {
+            background: #f1f1f1;
+            padding: 8px 12px;
+            border-radius: 12px;
+            margin-bottom: 8px;
+            max-width: 85%;
+        }
+
+        .user-msg {
+            background: #ffbe33;
+            color: #fff;
+            padding: 8px 12px;
+            border-radius: 12px;
+            margin-bottom: 8px;
+            margin-left: auto;
+            max-width: 85%;
+        }
+
+        /* Input */
+        .chatbot-input {
+            display: flex;
+            border-top: 1px solid #eee;
+        }
+
+            .chatbot-input input {
+                flex: 1;
+                border: none;
+                padding: 10px;
+                outline: none;
+            }
+
+            .chatbot-input button {
+                background: #ffbe33;
+                border: none;
+                padding: 0 15px;
+                color: #fff;
+                cursor: pointer;
+            }
+
+        /* ===== CHATBOT TEXT COLOR ===== */
+        .chatbot-messages {
+            color: #333; /* chữ tối */
+            background: #fafafa;
+        }
+
+        .bot-msg {
+            background: #f1f1f1;
+            color: #333;
+        }
+
+        .user-msg {
+            background: #ffbe33;
+            color: #222; /* chữ tối hơn để dễ đọc */
+            font-weight: 500;
+        }
+
+        .chatbot-input input {
+            color: #333;
+        }
+
+            .chatbot-input input::placeholder {
+                color: #999;
+            }
+        /* ===== CHATBOT ANIMATION ===== */
+        #chatbot-box {
+            opacity: 0;
+            transform: translateY(20px) scale(0.95);
+            pointer-events: none;
+            transition: all 0.35s ease;
+        }
+
+            /* Khi mở */
+            #chatbot-box.show {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+                pointer-events: auto;
+            }
+
+        /* ===== TYPING INDICATOR ===== */
+        .typing {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            background: #f1f1f1;
+            padding: 8px 12px;
+            border-radius: 12px;
+            width: fit-content;
+            margin-bottom: 8px;
+        }
+
+            .typing span {
+                width: 6px;
+                height: 6px;
+                background: #999;
+                border-radius: 50%;
+                animation: blink 1.4s infinite both;
+            }
+
+                .typing span:nth-child(2) {
+                    animation-delay: 0.2s;
+                }
+
+                .typing span:nth-child(3) {
+                    animation-delay: 0.4s;
+                }
+
+        @@keyframes blink {
+            0%
+
+        {
+            opacity: 0.2;
+        }
+
+        20% {
+            opacity: 1;
+        }
+
+        100% {
+            opacity: 0.2;
+        }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="hero_area">
+            @RenderBody()
+    </div>
+    <!-- footer section -->
+    <footer class="footer_section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 footer-col">
+                    <div class="footer_contact">
+                        <h4>
+                            Contact Us
+                        </h4>
+                        <div class="contact_link_box">
+                            <a href="">
+                                <i class="fa fa-map-marker" aria-hidden="true"></i>
+                                <span>
+                                    Location
+                                </span>
+                            </a>
+                            <a href="">
+                                <i class="fa fa-phone" aria-hidden="true"></i>
+                                <span>
+                                    Call +01 1234567890
+                                </span>
+                            </a>
+                            <a href="">
+                                <i class="fa fa-envelope" aria-hidden="true"></i>
+                                <span>
+                                    demo@gmail.com
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 footer-col">
+                    <div class="footer_detail">
+                        <a href="" class="footer-logo">
+                            Feane
+                        </a>
+                        <p>
+                            Necessary, making this the first true generator on the Internet. It uses a dictionary of over 200 Latin
+                            words, combined with
+                        </p>
+                        <div class="footer_social">
+                            <a href="">
+                                <i class="fa fa-facebook" aria-hidden="true"></i>
+                            </a>
+                            <a href="">
+                                <i class="fa fa-twitter" aria-hidden="true"></i>
+                            </a>
+                            <a href="">
+                                <i class="fa fa-linkedin" aria-hidden="true"></i>
+                            </a>
+                            <a href="">
+                                <i class="fa fa-instagram" aria-hidden="true"></i>
+                            </a>
+                            <a href="">
+                                <i class="fa fa-pinterest" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 footer-col">
+                    <h4>
+                        Opening Hours
+                    </h4>
+                    <p>
+                        Everyday
+                    </p>
+                    <p>
+                        10.00 Am -10.00 Pm
+                    </p>
+                </div>
+            </div>
+            
+        </div>
+
+        <!-- CHATBOT BUTTON -->
+        <div id="chatbot-toggle">
+            <i class="fa fa-comments"></i>
+        </div>
+
+        <!-- CHATBOT BOX -->
+        <div id="chatbot-box">
+            <div class="chatbot-header">
+                <span>🤖 Feane Bot</span>
+                <button id="chatbot-close">✕</button>
+            </div>
+
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="bot-msg">
+                    Xin chào 👋 Tôi có thể giúp gì cho bạn?
+                </div>
+            </div>
+
+            <div class="chatbot-input">
+                <input type="text" id="chatbotInput" placeholder="Nhập câu hỏi..." />
+                <button onclick="sendMessage()">Gửi</button>
+            </div>
+        </div>
+
+
+    </footer>
+    <!-- footer section -->
+        <script src="@Url.Content("~/assets/js/jquery-3.4.1.min.js")"></script>
+        <script src="https://cdn.jsdelivr.net/npm/popper_js@1.16.0/dist/umd/popper.min.js"></script>
+        <script src="@Url.Content("~/assets/js/bootstrap.js")"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+        <script src="https://unpkg.com/isotope-layout@3.0.4/dist/isotope.pkgd.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js"></script>
+        <script src="~/js/style.js"></script>
+    <script src="~/assets/js/custom.js" asp-append-version="true"></script>
+
+    <!-- Google Map -->
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCh39n5U-4IoWpsVGUHWdqB6puEkhRLdmI&callback=myMap">
+    </script>
+    <!-- End Google Map -->
+
+    <script>
+        const toggleBtn = document.getElementById("chatbot-toggle");
+        const chatbotBox = document.getElementById("chatbot-box");
+        const closeBtn = document.getElementById("chatbot-close");
+        const messages = document.getElementById("chatbotMessages");
+        const input = document.getElementById("chatbotInput");
+
+        toggleBtn.onclick = () => {
+            chatbotBox.style.display = "flex";
+            setTimeout(() => chatbotBox.classList.add("show"), 10);
+        };
+
+        closeBtn.onclick = () => {
+            chatbotBox.classList.remove("show");
+            setTimeout(() => chatbotBox.style.display = "none", 300);
+        };
+
+        // ===== HELPER =====
+        function appendUser(text) {
+            const div = document.createElement("div");
+            div.className = "user-msg";
+            div.innerText = text;
+            messages.appendChild(div);
+            messages.scrollTop = messages.scrollHeight;
+        }
+
+        function appendBot(text) {
+            const div = document.createElement("div");
+            div.className = "bot-msg";
+            div.innerText = text;
+            messages.appendChild(div);
+            messages.scrollTop = messages.scrollHeight;
+        }
+
+        function showTyping() {
+            const div = document.createElement("div");
+            div.className = "typing";
+            div.id = "typing";
+            div.innerHTML = `<span></span><span></span><span></span>`;
+            messages.appendChild(div);
+            messages.scrollTop = messages.scrollHeight;
+        }
+
+        function removeTyping() {
+            const typing = document.getElementById("typing");
+            if (typing) typing.remove();
+        }
+
+        // ===== SEND MESSAGE =====
+        async function sendMessage() {
+            const text = input.value.trim();
+            if (!text) return;
+
+            appendUser(text);
+            input.value = "";
+            showTyping();
+
+            try {
+                const res = await fetch("/api/chatbot/ask", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ message: text })
+                });
+
+                const data = await res.json();
+                removeTyping();
+                appendBot(data.reply);
+            } catch (e) {
+                removeTyping();
+                appendBot("❌ Xin lỗi, hệ thống đang bận. Vui lòng thử lại.");
+            }
+        }
+
+        // ===== ENTER TO SEND =====
+        input.addEventListener("keypress", function (e) {
+            if (e.key === "Enter") {
+                e.preventDefault();
+                sendMessage();
+            }
+        });
+    </script>
+
+
+
+</body>
+</html>

@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5F0498-9B8C-4A7B-A0E3-7542E5E48076}|feane\\feane.csproj|d:\\tranmanhlinh\\feane\\feane -asp\\feane\\feane\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF5F0498-9B8C-4A7B-A0E3-7542E5E48076}|feane\\feane.csproj|solutionrelative:feane\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5F0498-9B8C-4A7B-A0E3-7542E5E48076}|feane\\feane.csproj|d:\\tranmanhlinh\\feane\\feane -asp\\feane\\feane\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF5F0498-9B8C-4A7B-A0E3-7542E5E48076}|feane\\feane.csproj|solutionrelative:feane\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5F0498-9B8C-4A7B-A0E3-7542E5E48076}|feane\\feane.csproj|d:\\tranmanhlinh\\feane\\feane -asp\\feane\\feane\\views\\blog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF5F0498-9B8C-4A7B-A0E3-7542E5E48076}|feane\\feane.csproj|solutionrelative:feane\\views\\blog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5F0498-9B8C-4A7B-A0E3-7542E5E48076}|feane\\feane.csproj|d:\\tranmanhlinh\\feane\\feane -asp\\feane\\feane\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF5F0498-9B8C-4A7B-A0E3-7542E5E48076}|feane\\feane.csproj|solutionrelative:feane\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5F0498-9B8C-4A7B-A0E3-7542E5E48076}|feane\\feane.csproj|d:\\tranmanhlinh\\feane\\feane -asp\\feane\\feane\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF5F0498-9B8C-4A7B-A0E3-7542E5E48076}|feane\\feane.csproj|solutionrelative:feane\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5F0498-9B8C-4A7B-A0E3-7542E5E48076}|feane\\feane.csproj|d:\\tranmanhlinh\\feane\\feane -asp\\feane\\feane\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF5F0498-9B8C-4A7B-A0E3-7542E5E48076}|feane\\feane.csproj|solutionrelative:feane\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5F0498-9B8C-4A7B-A0E3-7542E5E48076}|feane\\feane.csproj|d:\\tranmanhlinh\\feane\\feane -asp\\feane\\feane\\areas\\admin\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF5F0498-9B8C-4A7B-A0E3-7542E5E48076}|feane\\feane.csproj|solutionrelative:feane\\areas\\admin\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5F0498-9B8C-4A7B-A0E3-7542E5E48076}|feane\\feane.csproj|d:\\tranmanhlinh\\feane\\feane -asp\\feane\\feane\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF5F0498-9B8C-4A7B-A0E3-7542E5E48076}|feane\\feane.csproj|solutionrelative:feane\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5F0498-9B8C-4A7B-A0E3-7542E5E48076}|feane\\feane.csproj|d:\\tranmanhlinh\\feane\\feane -asp\\feane\\feane\\dtos\\chatrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF5F0498-9B8C-4A7B-A0E3-7542E5E48076}|feane\\feane.csproj|solutionrelative:feane\\dtos\\chatrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5F0498-9B8C-4A7B-A0E3-7542E5E48076}|feane\\feane.csproj|d:\\tranmanhlinh\\feane\\feane -asp\\feane\\feane\\controllers\\chatbotcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF5F0498-9B8C-4A7B-A0E3-7542E5E48076}|feane\\feane.csproj|solutionrelative:feane\\controllers\\chatbotcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5F0498-9B8C-4A7B-A0E3-7542E5E48076}|feane\\feane.csproj|d:\\tranmanhlinh\\feane\\feane -asp\\feane\\feane\\enums\\chatintent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF5F0498-9B8C-4A7B-A0E3-7542E5E48076}|feane\\feane.csproj|solutionrelative:feane\\enums\\chatintent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 202,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CheckOutController.cs",
+              "DocumentMoniker": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\feane\\Controllers\\CheckOutController.cs",
+              "RelativeDocumentMoniker": "feane\\Controllers\\CheckOutController.cs",
+              "ToolTip": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\feane\\Controllers\\CheckOutController.cs",
+              "RelativeToolTip": "feane\\Controllers\\CheckOutController.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T01:58:54.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\feane\\Views\\CheckOut\\Index.cshtml",
+              "RelativeDocumentMoniker": "feane\\Views\\CheckOut\\Index.cshtml",
+              "ToolTip": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\feane\\Views\\CheckOut\\Index.cshtml*",
+              "RelativeToolTip": "feane\\Views\\CheckOut\\Index.cshtml*",
+              "ViewState": "AgIAAKYEAAAAAAAAAAAAAMQEAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T01:58:49.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\feane\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "feane\\Controllers\\CartController.cs",
+              "ToolTip": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\feane\\Controllers\\CartController.cs",
+              "RelativeToolTip": "feane\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAowK0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T01:46:36.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\feane\\Views\\Blog\\Index.cshtml",
+              "RelativeDocumentMoniker": "feane\\Views\\Blog\\Index.cshtml",
+              "ToolTip": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\feane\\Views\\Blog\\Index.cshtml",
+              "RelativeToolTip": "feane\\Views\\Blog\\Index.cshtml",
+              "ViewState": "AgIAAOYBAAAAAAAAAAAAAP8BAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T01:43:45.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BlogController.cs",
+              "DocumentMoniker": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\feane\\Controllers\\BlogController.cs",
+              "RelativeDocumentMoniker": "feane\\Controllers\\BlogController.cs",
+              "ToolTip": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\feane\\Controllers\\BlogController.cs",
+              "RelativeToolTip": "feane\\Controllers\\BlogController.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAA7wGYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T01:06:18.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\feane\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "feane\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\feane\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "feane\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T23:41:43.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_LayoutAdmin.cshtml",
+              "DocumentMoniker": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\feane\\Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeDocumentMoniker": "feane\\Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "ToolTip": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\feane\\Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeToolTip": "feane\\Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "ViewState": "AgIAAOQAAAAAAAAAAAAAAOsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-13T18:22:28.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\feane\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "feane\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\feane\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "feane\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAIMBAAAAAAAAAAAAAGMBAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-13T18:21:45.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ChatRequest.cs",
+              "DocumentMoniker": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\feane\\DTOs\\ChatRequest.cs",
+              "RelativeDocumentMoniker": "feane\\DTOs\\ChatRequest.cs",
+              "ToolTip": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\feane\\DTOs\\ChatRequest.cs",
+              "RelativeToolTip": "feane\\DTOs\\ChatRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T18:21:11.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ChatIntent.cs",
+              "DocumentMoniker": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\feane\\Enums\\ChatIntent.cs",
+              "RelativeDocumentMoniker": "feane\\Enums\\ChatIntent.cs",
+              "ToolTip": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\feane\\Enums\\ChatIntent.cs",
+              "RelativeToolTip": "feane\\Enums\\ChatIntent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T18:20:44.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ChatbotController.cs",
+              "DocumentMoniker": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\feane\\Controllers\\ChatbotController.cs",
+              "RelativeDocumentMoniker": "feane\\Controllers\\ChatbotController.cs",
+              "ToolTip": "D:\\TranManhLinh\\feane\\feane -ASP\\feane\\feane\\Controllers\\ChatbotController.cs",
+              "RelativeToolTip": "feane\\Controllers\\ChatbotController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T18:20:03.069Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1009 @@
+﻿@using Microsoft.AspNetCore.Http
+@using System.Security.Claims
+@{
+    var isLogin = User.Identity.IsAuthenticated;
+    var userName = User.Identity.Name;
+    var role = User.FindFirstValue(ClaimTypes.Role);
+}
+@model feane.ViewModels.CartViewModel
+
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: #f5f1eb;
+    }
+
+    .hero_area {
+        height: auto !important;
+        min-height: auto !important;
+        padding-bottom: 0 !important;
+    }
+
+    .bg-box img {
+        height: 400px; /* chiều cao background slider */
+        object-fit: fill;
+    }
+    /* Hero banner */
+    .hero {
+        position: relative;
+        height: 350px;
+        background: url('https://hoanghamobile.com/tin-tuc/wp-content/uploads/2024/04/anh-ha-noi.jpg');
+        filter: grayscale(40%);
+    }
+
+        .hero .overlay {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: rgba(255,255,255,0.5);
+        }
+
+    .hero-content {
+        position: absolute;
+        bottom: 60px;
+        width: 100%;
+        text-align: center;
+        color: #4b2f1d;
+    }
+
+        .hero-content h1 {
+            font-size: 60px;
+            margin: 0;
+            font-weight: 900;
+        }
+
+        .hero-content p {
+            font-size: 22px;
+            margin-top: 10px;
+        }
+
+    /* About section layout */
+    .about-section {
+        display: flex;
+        justify-content: space-between;
+        padding: 60px 120px;
+    }
+
+    .about-left {
+        width: 50%;
+    }
+
+        .about-left h2 {
+            font-size: 30px;
+            font-weight: 800;
+            color: #7b3f22;
+        }
+
+        .about-left h3 {
+            font-size: 18px;
+            color: #444;
+        }
+
+        .about-left p {
+            line-height: 1.7;
+            font-size: 16px;
+            color: #333;
+        }
+
+    /* Slideshow */
+    .about-right {
+        width: 45%;
+    }
+
+    .slider {
+        position: relative;
+        width: 100%;
+        height: 380px;
+        overflow: hidden;
+        border-radius: 12px;
+    }
+
+    .slide {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: none;
+    }
+
+        .slide.active {
+            display: block;
+        }
+
+    .dots {
+        text-align: center;
+        margin-top: 12px;
+    }
+
+    .dot {
+        height: 12px;
+        width: 12px;
+        margin: 5px;
+        display: inline-block;
+        background: #c4b4a6;
+        border-radius: 50%;
+        cursor: pointer;
+    }
+
+        .dot.active {
+            background: #7b3f22;
+        }
+    /* GALLERY SECTION */
+    .gallery-section {
+        text-align: center;
+        padding: 50px 0 80px;
+    }
+
+    .gallery-title {
+        font-size: 32px;
+        color: #5e3e2f;
+        font-weight: 800;
+        margin-bottom: 35px;
+    }
+
+    .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        grid-gap: 12px;
+        width: 80%;
+        margin: auto;
+    }
+
+        .gallery-grid img {
+            width: 100%;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+            .gallery-grid img:hover {
+                transform: scale(1.03);
+            }
+
+    /* small note */
+    .gallery-note {
+        margin-top: 15px;
+        font-style: italic;
+        color: #444;
+    }
+
+    /* PREVIEW POPUP */
+    .preview {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.8);
+        backdrop-filter: blur(3px);
+        display: none;
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+    }
+
+        .preview img {
+            max-width: 70%;
+            max-height: 80%;
+            border-radius: 10px;
+            box-shadow: 0 0 20px #000;
+        }
+
+    .user-dropdown {
+        position: relative;
+    }
+
+    .user-btn {
+        background: transparent;
+        border: none;
+        color: #fff;
+        font-weight: 600;
+        cursor: pointer;
+        padding: 8px 14px;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        cursor: pointer;
+        padding: 8px 12px;
+        border-radius: 25px;
+        transition: background 0.3s ease;
+    }
+
+        .user-btn i {
+            font-size: 14px;
+        }
+
+        .user-btn:hover {
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+    .dropdown-menu {
+        position: absolute;
+        top: 120%;
+        right: 0;
+        min-width: 220px;
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        list-style: none;
+        padding: 10px 0;
+        display: none;
+        z-index: 9999;
+        animation: dropdownFade 0.25s ease;
+    }
+
+        .dropdown-menu.show {
+            display: block;
+        }
+
+        .dropdown-menu li a {
+            display: block;
+            padding: 10px 18px;
+            color: #333;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background 0.25s ease, color 0.25s ease;
+        }
+
+            .dropdown-menu li a:hover {
+                background: #f6f6f6;
+                color: #ffbe33;
+            }
+
+    .divider {
+        height: 1px;
+        background: #eee;
+        margin: 6px 0;
+    }
+
+    .cart-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,.4);
+        display: none;
+        z-index: 998;
+    }
+
+        .cart-overlay.active {
+            display: block;
+        }
+
+    .cart-sidebar {
+        position: fixed;
+        top: 0;
+        right: -380px;
+        width: 360px;
+        height: 100%;
+        background: #fff;
+        z-index: 999;
+        display: flex;
+        flex-direction: column;
+        transition: .3s ease;
+    }
+
+        .cart-sidebar.active {
+            right: 0;
+        }
+
+    .cart-header, .cart-footer {
+        padding: 16px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .cart-footer {
+        border-top: 1px solid #eee;
+    }
+
+    .cart-body {
+        flex: 1;
+        padding: 16px;
+        overflow-y: auto;
+    }
+
+    .cart-item {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 12px;
+    }
+
+        .cart-item img {
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+        }
+
+    .cart-remove {
+        cursor: pointer;
+        color: red;
+        font-size: 13px;
+    }
+
+    .cart-badge {
+        position: absolute;
+        top: -6px;
+        right: -6px;
+        background: red;
+        color: #fff;
+        font-size: 11px;
+        border-radius: 50%;
+        padding: 2px 6px;
+    }
+
+    /* ================= CART PAGE ================= */
+
+    .cart-page {
+        max-width: 1150px;
+        margin: 60px auto;
+        padding: 0 15px;
+    }
+
+    .cart-title {
+        font-size: 30px;
+        font-weight: 800;
+        color: #5e3e2f;
+        margin-bottom: 30px;
+    }
+
+    /* Layout */
+    .cart-layout {
+        display: grid;
+        grid-template-columns: 2.2fr 1fr;
+        gap: 30px;
+    }
+
+    /* LEFT */
+    .cart-page-items {
+        background: #fff;
+        border-radius: 16px;
+        padding: 25px;
+        box-shadow: 0 15px 40px rgba(0,0,0,.06);
+    }
+
+    .cart-product {
+        display: grid;
+        grid-template-columns: 90px 1fr;
+        gap: 18px;
+        padding: 20px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+        .cart-product:last-child {
+            border-bottom: none;
+        }
+
+        .cart-product img {
+            width: 90px;
+            height: 90px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+    .cart-product-info h4 {
+        margin: 0;
+        font-size: 17px;
+        font-weight: 700;
+    }
+
+    .cart-product-price {
+        color: #e74c3c;
+        font-weight: 700;
+        margin-top: 6px;
+    }
+
+    /* Quantity */
+    .cart-qty {
+        display: inline-flex;
+        align-items: center;
+        margin-top: 10px;
+        gap: 6px;
+    }
+
+        .cart-qty button {
+            width: 28px;
+            height: 28px;
+            border-radius: 6px;
+            border: 1px solid #ddd;
+            background: #f7f7f7;
+            cursor: pointer;
+            font-weight: 700;
+        }
+
+        .cart-qty span {
+            min-width: 26px;
+            text-align: center;
+        }
+
+    /* Remove */
+    .cart-remove {
+        margin-top: 6px;
+        font-size: 13px;
+        color: #e74c3c;
+        cursor: pointer;
+    }
+
+    /* RIGHT */
+    .cart-summary {
+        background: #fff;
+        border-radius: 16px;
+        padding: 28px;
+        box-shadow: 0 15px 40px rgba(0,0,0,.06);
+        position: sticky;
+        top: 100px;
+    }
+
+        .cart-summary h3 {
+            margin-top: 0;
+            font-size: 22px;
+            font-weight: 800;
+            color: #5e3e2f;
+        }
+
+    .summary-row,
+    .summary-total {
+        display: flex;
+        justify-content: space-between;
+        margin: 14px 0;
+        font-size: 15px;
+    }
+
+    .summary-total {
+        font-size: 18px;
+        font-weight: 800;
+    }
+
+    /* Button */
+    .checkout-btn {
+        width: 100%;
+        padding: 15px;
+        background: #ffbe33;
+        border: none;
+        color: #222;
+        font-weight: 800;
+        border-radius: 10px;
+        cursor: pointer;
+        margin-top: 20px;
+        transition: .3s;
+    }
+
+        .checkout-btn:hover {
+            background: #f5a623;
+        }
+
+    /* Empty */
+    .cart-empty {
+        text-align: center;
+        padding: 60px 0;
+        color: #777;
+        font-style: italic;
+    }
+
+    /* Responsive */
+    @@media (max-width: 900px) {
+        .cart-layout {
+            grid-template-columns: 1fr;
+        }
+
+        .cart-summary {
+            position: static;
+        }
+        /* ================= VOUCHER ================= */
+
+        .voucher-box {
+            margin: 20px 0;
+        }
+
+            .voucher-box label {
+                display: block;
+                font-weight: 700;
+                color: #5e3e2f;
+                margin-bottom: 8px;
+            }
+
+        .voucher-input {
+            display: flex;
+            gap: 8px;
+        }
+
+            .voucher-input input {
+                flex: 1;
+                padding: 10px 12px;
+                border-radius: 8px;
+                border: 1px solid #ddd;
+                font-size: 14px;
+            }
+
+            .voucher-input button {
+                padding: 10px 16px;
+                border-radius: 8px;
+                border: none;
+                background: #ffbe33;
+                font-weight: 700;
+                cursor: pointer;
+                transition: .25s;
+            }
+
+                .voucher-input button:hover {
+                    background: #f5a623;
+                }
+
+        .voucher-message {
+            display: block;
+            margin-top: 6px;
+            font-size: 13px;
+        }
+
+            .voucher-message.success {
+                color: #27ae60;
+            }
+
+            .voucher-message.error {
+                color: #e74c3c;
+            }
+    }
+    /* ================= VOUCHER INPUT ================= */
+
+    .voucher-section {
+        margin: 18px 0 10px;
+    }
+
+    .voucher-label {
+        display: block;
+        font-size: 14px;
+        font-weight: 700;
+        color: #5e3e2f;
+        margin-bottom: 6px;
+    }
+
+    /* Input + Button */
+    .voucher-control {
+        display: flex;
+        gap: 8px;
+    }
+
+        .voucher-control input {
+            flex: 1;
+            height: 40px;
+            padding: 0 12px;
+            border-radius: 8px;
+            border: 1.5px solid #ddd;
+            font-size: 14px;
+            transition: all .25s ease;
+        }
+
+            .voucher-control input:focus {
+                outline: none;
+                border-color: #ffbe33;
+                box-shadow: 0 0 0 2px rgba(255,190,51,0.25);
+            }
+
+        /* Button */
+        .voucher-control button {
+            height: 40px;
+            padding: 0 18px;
+            border-radius: 8px;
+            border: none;
+            background: #ffbe33;
+            color: #222;
+            font-weight: 700;
+            font-size: 14px;
+            cursor: pointer;
+            transition: .25s ease;
+            white-space: nowrap;
+        }
+
+            .voucher-control button:hover {
+                background: #f5a623;
+            }
+
+    /* Status text */
+    .voucher-status {
+        margin-top: 6px;
+        font-size: 13px;
+    }
+
+        .voucher-status.success {
+            color: #27ae60;
+        }
+
+        .voucher-status.error {
+            color: #e74c3c;
+        }
+    /* ================= CART TABLE ================= */
+
+    .cart-table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+        .cart-table thead th {
+            text-align: left;
+            padding: 14px 10px;
+            font-size: 14px;
+            font-weight: 800;
+            color: #5e3e2f;
+            border-bottom: 2px solid #eee;
+        }
+
+        .cart-table tbody td {
+            padding: 16px 10px;
+            border-bottom: 1px solid #eee;
+            vertical-align: middle;
+        }
+
+    /* Product */
+    .product-cell {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+    }
+
+        .product-cell img {
+            width: 70px;
+            height: 70px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+    .product-info h4 {
+        margin: 0;
+        font-size: 16px;
+        font-weight: 700;
+    }
+
+    /* Price */
+    .price-cell {
+        color: #e74c3c;
+        font-weight: 700;
+    }
+
+    /* Quantity */
+    .qty-cell {
+        width: 140px;
+    }
+
+    .cart-qty {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+    }
+
+        .cart-qty button {
+            width: 28px;
+            height: 28px;
+            border-radius: 6px;
+            border: 1px solid #ddd;
+            background: #f7f7f7;
+            cursor: pointer;
+            font-weight: 700;
+        }
+
+    /* Total */
+    .total-cell {
+        font-weight: 800;
+    }
+
+    /* Action */
+    .action-cell {
+        text-align: right;
+    }
+
+    .remove-btn {
+        color: #e74c3c;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+        .remove-btn:hover {
+            text-decoration: underline;
+        }
+
+    /* ==== FIX IMAGE BREAK TABLE LAYOUT ==== */
+
+    .product-cell img {
+        width: 70px; /* cố định chiều ngang */
+        height: 70px; /* cố định chiều cao */
+        min-width: 70px; /* chống co ảnh */
+        min-height: 70px;
+        object-fit: cover; /* cắt ảnh cho vừa khung */
+        border-radius: 10px;
+        display: block;
+    }
+
+    .wrapper {
+        display: flex;
+        justify-content: center;
+        padding: 60px 0;
+    }
+
+    .card {
+        width: 420px;
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 6px 25px rgba(0,0,0,0.08);
+        overflow: hidden;
+    }
+
+    .card-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px;
+        border-bottom: 1px solid #eee;
+    }
+
+        .card-header img {
+            height: 30px;
+        }
+
+    .card-body {
+        padding: 20px;
+    }
+
+        .card-body h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 22px;
+            font-weight: 600;
+        }
+
+    .method {
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        padding: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 12px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+        .method:hover {
+            border-color: #0072bc;
+        }
+
+        .method.active {
+            border-color: #0072bc;
+            background: #f0f8ff;
+        }
+
+    .method-left {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 14px;
+    }
+
+        .method-left img {
+            height: 28px;
+        }
+
+    .method-right img {
+        height: 36px;
+    }
+
+    .card-footer {
+        padding: 15px;
+        border-top: 1px solid #eee;
+        text-align: center;
+        font-size: 13px;
+        color: #777;
+    }
+
+    .secure {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 10px;
+    }
+
+        .secure img {
+            height: 30px;
+        }
+</style>
+
+<div class="bg-box">
+    <img src="~/assets/images/background/hero-bg.jpg" alt="">
+</div>
+<!-- header section strats -->
+<header class="header_section">
+    <div class="container">
+        <nav class="navbar navbar-expand-lg custom_nav-container ">
+            <a class="navbar-brand" href="about.html">
+                <span>
+                    Feane
+                </span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class=""> </span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto">
+
+                    @await Component.InvokeAsync("MenuTop");
+
+                </ul>
+
+                <div class="user_option d-flex align-items-center">
+
+                    <!-- CART -->
+                    <a class="cart_link" href="javascript:void(0)" id="openCart">
+
+                        <svg version="1.1" viewBox="0 0 456.029 456.029">
+                            <g>
+                                <path d="M345.6,338.862c-29.184,0-53.248,23.552-53.248,53.248c0,29.184,23.552,53.248,53.248,53.248z" />
+                                <path d="M439.296,84.91H112.64l-5.12-34.304
+C104.448,27.566,84.992,10.67,61.952,10.67H20.48
+C9.216,10.67,0,19.886,0,31.15c0,11.264,9.216,20.48,20.48,20.48h41.472
+l31.744,216.064c4.096,27.136,27.648,47.616,55.296,47.616h212.992
+c26.624,0,49.664-18.944,55.296-45.056l33.28-166.4z" />
+                            </g>
+                        </svg>
+
+                        <span id="cartBadge" class="cart-badge">0</span>
+                    </a>
+
+                    <!-- SEARCH -->
+                    <form class="form-inline">
+                        <button class="btn nav_search-btn" type="submit">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </form>
+
+                    @if (string.IsNullOrEmpty(userName))
+                    {
+                        <!-- CHƯA ĐĂNG NHẬP -->
+                        <a href="/Account/Login" class="order_online">
+                            Đăng nhập
+                        </a>
+                    }
+                    else
+                    {
+                        <!-- ĐÃ ĐĂNG NHẬP -->
+                        <div class="user-dropdown">
+                            <button class="user-btn" id="userToggle">
+                                <i class="fa fa-user"></i>
+                                <span>@userName</span>
+                                <i class="fa fa-caret-down"></i>
+                            </button>
+
+                            <ul class="dropdown-menu" id="userMenu">
+                                <li><a href="/Booking/MyBooking">📋 Đặt bàn của tôi</a></li>
+                                <li><a href="/Order/MyOrders">🛒 Đơn hàng</a></li>
+                                <li><a href="/Account/Profile">⚙️ Thông tin cá nhân</a></li>
+                                <li class="divider"></li>
+                                <li><a href="/Account/Logout">🚪 Đăng xuất</a></li>
+                            </ul>
+                        </div>
+                    }
+                </div>
+            </div>
+
+        </nav>
+    </div>
+</header>
+<!-- end header section -->
+<!-- Overlay -->
+<div id="cartOverlay" class="cart-overlay"></div>
+
+<!-- Sidebar Cart -->
+<div id="cartSidebar" class="cart-sidebar">
+    <div class="cart-header">
+        <h5>GIỎ HÀNG</h5>
+        <span class="close-cart" id="closeCart">&times;</span>
+    </div>
+
+    <div class="cart-body" id="cartItems">
+        <!-- JS render sản phẩm ở đây -->
+    </div>
+
+    <div class="cart-footer">
+        <div class="cart-total">
+            <span>TỔNG TIỀN:</span>
+            <strong id="cartTotal">0đ</strong>
+        </div>
+
+        <a href="/Cart" class="btn btn-outline-dark w-100 mb-2">
+            XEM GIỎ HÀNG
+        </a>
+        <a href="/Checkout" class="btn btn-dark w-100">
+            THANH TOÁN
+        </a>
+    </div>
+</div>
+
+
+
+</div>
+<!-- Background banner -->
+<section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+        <h1 style="font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif">PHƯƠNG THỨC THANH TOÁN</h1>
+        <p>Feane</p>
+    </div>
+</section>
+</div>
+
+<div class="wrapper">
+    <div class="card">
+
+
+
+        <!-- BODY -->
+        <div class="card-body">
+            <h2>Chọn phương thức thanh toán </h2>
+
+            <div class="method" data-method="QR">
+                <div class="method-left">
+                    <img src="https://www.misa.vn/wp-content/uploads/2020/06/Bank.jpg">
+                    <span>App Ngân hàng & Ví điện tử (VNPAYQR)</span>
+                </div>
+                <div class="method-right">
+                    <img src="https://www.misa.vn/wp-content/uploads/2020/06/Bank.jpg">
+                </div>
+            </div>
+
+            <div class="method" data-method="ATM">
+                <div class="method-left">
+                    <img src="https://simg.zalopay.com.vn/zlp-website/assets/cac_loai_the_ngan_hang_1_e83c9ce962.jpg">
+                    <span>Thẻ nội địa và tài khoản ngân hàng</span>
+                </div>
+            </div>
+
+            <div class="method" data-method="CARD">
+                <div class="method-left">
+                    <img src="https://cdn-icons-png.flaticon.com/512/633/633611.png">
+                    <span>Thẻ thanh toán quốc tế</span>
+                </div>
+                <div class="method-right">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Visa.svg">
+                </div>
+            </div>
+
+            <div class="method" data-method="APP">
+                <div class="method-left">
+                    <img src="https://admin.softmaster.vn/_default_upload_bucket/cd4ad37ac9f9ae75473542526f69e79e.png">
+                    <span>App VNPAY</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <div class="card-footer">
+            hotrovnpay@vnpay.vn
+            <div class="secure">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/HTTPS_icon.png">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/3/35/PCI_DSS_Compliant.png">
+            </div>
+        </div>
+
+    </div>
+</div>
+<script>
+        let selectedMethod = null;
+
+    document.querySelectorAll('.method').forEach(item => {
+        item.addEventListener('click', () => {
+            document.querySelectorAll('.method')
+                .forEach(m => m.classList.remove('active'));
+
+            item.classList.add('active');
+            selectedMethod = item.dataset.method;
+
+            console.log("Đã chọn:", selectedMethod);
+
+            // 👉 Sau này redirect thật:
+            // window.location.href = `/vnpay/create?method=${selectedMethod}`;
+        });
+    });
+</script>

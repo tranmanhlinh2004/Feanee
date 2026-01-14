@@ -1,0 +1,1484 @@
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\appsettings.Development.json
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\appsettings.json
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\feane.staticwebassets.runtime.json
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\feane.staticwebassets.endpoints.json
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\feane.exe
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\feane.deps.json
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\feane.runtimeconfig.json
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\feane.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\feane.pdb
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Antiforgery.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.Abstractions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.BearerToken.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.Cookies.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.Core.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.OAuth.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authorization.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authorization.Policy.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Authorization.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Endpoints.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Forms.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Server.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Web.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Connections.Abstractions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.CookiePolicy.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Cors.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.DataProtection.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.DataProtection.Extensions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Diagnostics.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Diagnostics.HealthChecks.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.HostFiltering.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Hosting.Abstractions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Hosting.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Html.Abstractions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Abstractions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Connections.Common.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Connections.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Extensions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Features.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Results.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.HttpLogging.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.HttpOverrides.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.HttpsPolicy.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Identity.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Localization.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Localization.Routing.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Metadata.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Abstractions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Core.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Cors.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Xml.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Localization.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Razor.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.RazorPages.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.OutputCaching.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.RateLimiting.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Razor.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Razor.Runtime.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.RequestDecompression.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.ResponseCaching.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.ResponseCompression.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Rewrite.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Routing.Abstractions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Routing.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.HttpSys.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.IIS.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.IISIntegration.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.Core.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.NamedPipes.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Quic.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Session.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.SignalR.Common.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.SignalR.Core.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.SignalR.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.SignalR.Protocols.Json.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.StaticFiles.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.WebSockets.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.WebUtilities.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.CSharp.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Binder.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.CommandLine.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Ini.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Json.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.KeyPerFile.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Xml.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Diagnostics.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Features.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.FileProviders.Composite.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.FileProviders.Physical.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Hosting.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Http.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Identity.Core.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Identity.Stores.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Localization.Abstractions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Localization.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.Configuration.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.Console.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.Debug.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.EventLog.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.EventSource.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.TraceSource.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.ObjectPool.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Options.DataAnnotations.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.WebEncoders.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.JSInterop.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Net.Http.Headers.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.VisualBasic.Core.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.VisualBasic.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Win32.Primitives.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Win32.Registry.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\mscorlib.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\netstandard.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.AppContext.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Buffers.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Collections.Concurrent.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Collections.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Collections.Immutable.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Collections.NonGeneric.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Collections.Specialized.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ComponentModel.Annotations.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ComponentModel.DataAnnotations.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ComponentModel.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ComponentModel.EventBasedAsync.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ComponentModel.Primitives.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ComponentModel.TypeConverter.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Configuration.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Console.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Core.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Data.Common.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Data.DataSetExtensions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Data.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.Contracts.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.Debug.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.EventLog.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.FileVersionInfo.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.Process.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.StackTrace.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.TextWriterTraceListener.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.Tools.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.TraceSource.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.Tracing.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Drawing.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Drawing.Primitives.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Dynamic.Runtime.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Formats.Asn1.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Formats.Tar.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Globalization.Calendars.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Globalization.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Globalization.Extensions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.Compression.Brotli.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.Compression.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.Compression.FileSystem.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.Compression.ZipFile.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.FileSystem.AccessControl.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.FileSystem.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.FileSystem.DriveInfo.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.FileSystem.Primitives.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.FileSystem.Watcher.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.IsolatedStorage.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.MemoryMappedFiles.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.Pipes.AccessControl.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.Pipes.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.UnmanagedMemoryStream.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Linq.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Linq.Expressions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Linq.Parallel.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Linq.Queryable.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Memory.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Http.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Http.Json.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.HttpListener.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Mail.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.NameResolution.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.NetworkInformation.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Ping.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Primitives.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Quic.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Requests.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Security.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.ServicePoint.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Sockets.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.WebClient.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.WebHeaderCollection.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.WebProxy.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.WebSockets.Client.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.WebSockets.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Numerics.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Numerics.Vectors.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ObjectModel.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.DispatchProxy.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.Emit.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.Emit.ILGeneration.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.Emit.Lightweight.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.Extensions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.Metadata.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.Primitives.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.TypeExtensions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Resources.Reader.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Resources.ResourceManager.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Resources.Writer.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.CompilerServices.Unsafe.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.CompilerServices.VisualC.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Extensions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Handles.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.InteropServices.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.InteropServices.JavaScript.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Intrinsics.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Loader.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Numerics.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Serialization.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Serialization.Formatters.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Serialization.Json.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Serialization.Primitives.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Serialization.Xml.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.AccessControl.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Claims.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.Algorithms.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.Cng.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.Csp.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.Encoding.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.OpenSsl.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.Primitives.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.X509Certificates.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.Xml.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Principal.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Principal.Windows.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.SecureString.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ServiceModel.Web.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ServiceProcess.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Text.Encoding.CodePages.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Text.Encoding.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Text.Encoding.Extensions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Text.RegularExpressions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Channels.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Overlapped.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.RateLimiting.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Tasks.Dataflow.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Tasks.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Tasks.Extensions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Tasks.Parallel.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Thread.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.ThreadPool.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Timer.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Transactions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Transactions.Local.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ValueTuple.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Web.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Web.HttpUtility.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Windows.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.Linq.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.ReaderWriter.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.Serialization.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.XDocument.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.XmlDocument.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.XmlSerializer.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.XPath.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.XPath.XDocument.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\refs\WindowsBase.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\elFinder.NetCore.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Humanizer.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.Razor.Extensions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\SlugGenerator.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\System.CodeDom.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\System.Text.Json.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\feane.csproj.AssemblyReference.cache
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\feane.GeneratedMSBuildEditorConfig.editorconfig
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\feane.AssemblyInfoInputs.cache
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\feane.AssemblyInfo.cs
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\feane.csproj.CoreCompileInputs.cache
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\feane.MvcApplicationPartsAssemblyInfo.cs
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\feane.MvcApplicationPartsAssemblyInfo.cache
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\feane.RazorAssemblyInfo.cache
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\feane.RazorAssemblyInfo.cs
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\scopedcss\bundle\feane.styles.css
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\scopedcss\projectbundle\feane.bundle.scp.css
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\staticwebassets.build.json
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\staticwebassets.development.json
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\feane.csproj.Up2Date
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\feane.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\refint\feane.dll
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\feane.pdb
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\feane.genruntimeconfig.cache
+D:\TranManhLinh\repo\feane -ASP\feane\feane\obj\Debug\net8.0\ref\feane.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\appsettings.json
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\feane.staticwebassets.runtime.json
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\feane.staticwebassets.endpoints.json
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\feane.exe
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\feane.deps.json
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\feane.runtimeconfig.json
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\feane.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\feane.pdb
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Antiforgery.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.Abstractions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.BearerToken.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.Cookies.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.Core.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.OAuth.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authorization.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authorization.Policy.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Authorization.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Endpoints.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Forms.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Server.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Web.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Connections.Abstractions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.CookiePolicy.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Cors.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.DataProtection.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.DataProtection.Extensions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Diagnostics.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Diagnostics.HealthChecks.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.HostFiltering.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Hosting.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Html.Abstractions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Connections.Common.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Connections.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Extensions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Features.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Results.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.HttpLogging.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.HttpOverrides.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.HttpsPolicy.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Identity.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Localization.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Localization.Routing.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Metadata.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Abstractions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Core.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Cors.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Xml.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Localization.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Razor.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.RazorPages.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.OutputCaching.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.RateLimiting.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Razor.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Razor.Runtime.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.RequestDecompression.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.ResponseCaching.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.ResponseCompression.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Rewrite.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Routing.Abstractions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Routing.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.HttpSys.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.IIS.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.IISIntegration.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.Core.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.NamedPipes.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Quic.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Session.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.SignalR.Common.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.SignalR.Core.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.SignalR.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.SignalR.Protocols.Json.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.StaticFiles.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.WebSockets.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.WebUtilities.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.CSharp.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.CommandLine.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Ini.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.KeyPerFile.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Xml.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Diagnostics.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Features.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.FileProviders.Composite.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.FileProviders.Embedded.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Hosting.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Http.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Identity.Core.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Localization.Abstractions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Localization.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.Console.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.Debug.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.EventLog.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.EventSource.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.TraceSource.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.ObjectPool.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Options.DataAnnotations.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.WebEncoders.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.JSInterop.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Net.Http.Headers.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.VisualBasic.Core.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.VisualBasic.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Win32.Primitives.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Win32.Registry.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\mscorlib.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\netstandard.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.AppContext.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Buffers.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Collections.Concurrent.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Collections.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Collections.Immutable.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Collections.NonGeneric.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Collections.Specialized.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ComponentModel.Annotations.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ComponentModel.DataAnnotations.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ComponentModel.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ComponentModel.EventBasedAsync.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ComponentModel.Primitives.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ComponentModel.TypeConverter.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Configuration.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Console.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Core.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Data.Common.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Data.DataSetExtensions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Data.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.Contracts.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.Debug.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.EventLog.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.FileVersionInfo.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.Process.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.StackTrace.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.TextWriterTraceListener.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.Tools.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.TraceSource.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.Tracing.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Drawing.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Drawing.Primitives.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Dynamic.Runtime.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Formats.Asn1.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Formats.Tar.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Globalization.Calendars.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Globalization.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Globalization.Extensions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.Compression.Brotli.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.Compression.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.Compression.FileSystem.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.Compression.ZipFile.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.FileSystem.AccessControl.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.FileSystem.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.FileSystem.DriveInfo.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.FileSystem.Primitives.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.FileSystem.Watcher.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.IsolatedStorage.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.MemoryMappedFiles.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.Pipes.AccessControl.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.Pipes.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.UnmanagedMemoryStream.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Linq.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Linq.Expressions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Linq.Parallel.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Linq.Queryable.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Memory.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Http.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Http.Json.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.HttpListener.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Mail.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.NameResolution.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.NetworkInformation.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Ping.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Primitives.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Quic.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Requests.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Security.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.ServicePoint.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Sockets.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.WebClient.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.WebHeaderCollection.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.WebProxy.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.WebSockets.Client.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.WebSockets.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Numerics.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Numerics.Vectors.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ObjectModel.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.DispatchProxy.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.Emit.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.Emit.ILGeneration.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.Emit.Lightweight.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.Extensions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.Metadata.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.Primitives.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.TypeExtensions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Resources.Reader.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Resources.ResourceManager.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Resources.Writer.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.CompilerServices.VisualC.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Extensions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Handles.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.InteropServices.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.InteropServices.JavaScript.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Intrinsics.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Loader.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Numerics.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Serialization.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Serialization.Formatters.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Serialization.Json.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Serialization.Primitives.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Serialization.Xml.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.AccessControl.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Claims.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.Algorithms.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.Cng.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.Csp.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.Encoding.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.OpenSsl.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.Primitives.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.X509Certificates.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.Xml.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Principal.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Principal.Windows.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.SecureString.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ServiceModel.Web.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ServiceProcess.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Text.Encoding.CodePages.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Text.Encoding.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Text.Encoding.Extensions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Text.RegularExpressions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Channels.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Overlapped.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.RateLimiting.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Tasks.Dataflow.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Tasks.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Tasks.Extensions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Tasks.Parallel.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Thread.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.ThreadPool.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Timer.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Transactions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Transactions.Local.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ValueTuple.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Web.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Web.HttpUtility.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Windows.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.Linq.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.ReaderWriter.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.Serialization.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.XDocument.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.XmlDocument.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.XmlSerializer.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.XPath.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.XPath.XDocument.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\WindowsBase.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\elFinder.NetCore.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Humanizer.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.Razor.Extensions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\SlugGenerator.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.csproj.AssemblyReference.cache
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.AssemblyInfoInputs.cache
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.AssemblyInfo.cs
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.csproj.CoreCompileInputs.cache
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.RazorAssemblyInfo.cache
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.RazorAssemblyInfo.cs
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.sourcelink.json
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\scopedcss\bundle\feane.styles.css
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\scopedcss\projectbundle\feane.bundle.scp.css
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.csproj.Up2Date
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\refint\feane.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.pdb
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.genruntimeconfig.cache
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\obj\Debug\net8.0\ref\feane.dll
+C:\Users\thain\OneDrive\Máy tính\clone\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\appsettings.Development.json
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\appsettings.json
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\feane.staticwebassets.runtime.json
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\feane.staticwebassets.endpoints.json
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\feane.exe
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\feane.deps.json
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\feane.runtimeconfig.json
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\feane.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\feane.pdb
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Antiforgery.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.Abstractions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.BearerToken.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.Cookies.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.Core.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.OAuth.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authorization.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authorization.Policy.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Authorization.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Endpoints.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Forms.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Server.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Web.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Connections.Abstractions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.CookiePolicy.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Cors.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.DataProtection.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.DataProtection.Extensions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Diagnostics.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Diagnostics.HealthChecks.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.HostFiltering.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Hosting.Abstractions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Hosting.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Html.Abstractions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Abstractions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Connections.Common.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Connections.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Extensions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Features.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Results.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.HttpLogging.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.HttpOverrides.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.HttpsPolicy.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Identity.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Localization.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Localization.Routing.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Metadata.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Abstractions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Core.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Cors.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Xml.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Localization.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Razor.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.RazorPages.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.OutputCaching.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.RateLimiting.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Razor.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Razor.Runtime.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.RequestDecompression.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.ResponseCaching.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.ResponseCompression.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Rewrite.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Routing.Abstractions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Routing.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.HttpSys.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.IIS.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.IISIntegration.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.Core.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.NamedPipes.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Quic.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Session.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.SignalR.Common.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.SignalR.Core.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.SignalR.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.SignalR.Protocols.Json.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.StaticFiles.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.WebSockets.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.AspNetCore.WebUtilities.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.CSharp.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Binder.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.CommandLine.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Ini.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Json.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.KeyPerFile.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Xml.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Diagnostics.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Features.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.FileProviders.Composite.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.FileProviders.Physical.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Hosting.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Http.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Identity.Core.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Identity.Stores.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Localization.Abstractions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Localization.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.Configuration.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.Console.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.Debug.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.EventLog.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.EventSource.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.TraceSource.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.ObjectPool.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.Options.DataAnnotations.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Extensions.WebEncoders.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.JSInterop.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Net.Http.Headers.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.VisualBasic.Core.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.VisualBasic.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Win32.Primitives.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\Microsoft.Win32.Registry.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\mscorlib.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\netstandard.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.AppContext.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Buffers.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Collections.Concurrent.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Collections.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Collections.Immutable.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Collections.NonGeneric.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Collections.Specialized.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ComponentModel.Annotations.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ComponentModel.DataAnnotations.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ComponentModel.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ComponentModel.EventBasedAsync.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ComponentModel.Primitives.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ComponentModel.TypeConverter.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Configuration.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Console.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Core.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Data.Common.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Data.DataSetExtensions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Data.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.Contracts.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.Debug.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.EventLog.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.FileVersionInfo.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.Process.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.StackTrace.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.TextWriterTraceListener.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.Tools.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.TraceSource.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Diagnostics.Tracing.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Drawing.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Drawing.Primitives.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Dynamic.Runtime.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Formats.Tar.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Globalization.Calendars.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Globalization.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Globalization.Extensions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.Compression.Brotli.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.Compression.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.Compression.FileSystem.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.Compression.ZipFile.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.FileSystem.AccessControl.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.FileSystem.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.FileSystem.DriveInfo.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.FileSystem.Primitives.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.FileSystem.Watcher.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.IsolatedStorage.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.MemoryMappedFiles.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.Pipes.AccessControl.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.Pipes.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.IO.UnmanagedMemoryStream.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Linq.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Linq.Expressions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Linq.Parallel.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Linq.Queryable.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Memory.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Http.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Http.Json.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.HttpListener.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Mail.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.NameResolution.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.NetworkInformation.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Ping.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Primitives.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Quic.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Requests.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Security.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.ServicePoint.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.Sockets.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.WebClient.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.WebHeaderCollection.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.WebProxy.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.WebSockets.Client.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Net.WebSockets.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Numerics.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Numerics.Vectors.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ObjectModel.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.DispatchProxy.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.Emit.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.Emit.ILGeneration.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.Emit.Lightweight.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.Extensions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.Metadata.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.Primitives.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Reflection.TypeExtensions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Resources.Reader.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Resources.ResourceManager.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Resources.Writer.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.CompilerServices.Unsafe.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.CompilerServices.VisualC.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Extensions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Handles.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.InteropServices.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.InteropServices.JavaScript.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Intrinsics.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Loader.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Numerics.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Serialization.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Serialization.Formatters.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Serialization.Json.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Serialization.Primitives.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Runtime.Serialization.Xml.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.AccessControl.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Claims.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.Algorithms.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.Cng.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.Csp.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.Encoding.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.OpenSsl.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.Primitives.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.X509Certificates.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Cryptography.Xml.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Principal.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.Principal.Windows.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Security.SecureString.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ServiceModel.Web.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ServiceProcess.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Text.Encoding.CodePages.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Text.Encoding.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Text.Encoding.Extensions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Text.RegularExpressions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Channels.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Overlapped.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.RateLimiting.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Tasks.Dataflow.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Tasks.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Tasks.Extensions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Tasks.Parallel.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Thread.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.ThreadPool.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Threading.Timer.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Transactions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Transactions.Local.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.ValueTuple.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Web.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Web.HttpUtility.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Windows.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.Linq.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.ReaderWriter.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.Serialization.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.XDocument.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.XmlDocument.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.XmlSerializer.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.XPath.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\System.Xml.XPath.XDocument.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\refs\WindowsBase.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Azure.Core.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Azure.Identity.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\elFinder.NetCore.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Humanizer.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.Razor.Extensions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Build.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\NuGet.Common.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\NuGet.Configuration.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\NuGet.Frameworks.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\NuGet.LibraryModel.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\NuGet.Packaging.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\NuGet.ProjectModel.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\NuGet.Protocol.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\NuGet.Versioning.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\SlugGenerator.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.ClientModel.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.CodeDom.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Memory.Data.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Text.Json.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\af\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ar\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\az\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\bg\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\cs\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\da\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\de\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\el\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\es\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\fa\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\fr\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\he\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\hr\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\hu\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\hy\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\id\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\is\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\it\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ja\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ku\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\lv\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\mt\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\nb\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\nl\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pl\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pt\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ro\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ru\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\sk\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\sl\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\sr\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\sv\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\tr\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\uk\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\vi\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\win\lib\net7.0\Microsoft.Win32.SystemEvents.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Drawing.Common.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Security.Cryptography.ProtectedData.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Windows.Extensions.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.csproj.AssemblyReference.cache
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.GeneratedMSBuildEditorConfig.editorconfig
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.AssemblyInfoInputs.cache
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.AssemblyInfo.cs
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.csproj.CoreCompileInputs.cache
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.MvcApplicationPartsAssemblyInfo.cs
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.MvcApplicationPartsAssemblyInfo.cache
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.RazorAssemblyInfo.cache
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.RazorAssemblyInfo.cs
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.sourcelink.json
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\scopedcss\Areas\Admin\Views\Shared\_LayoutAdmin.cshtml.rz.scp.css
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\scopedcss\bundle\feane.styles.css
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\scopedcss\projectbundle\feane.bundle.scp.css
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\staticwebassets.build.json
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\staticwebassets.development.json
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.csproj.Up2Date
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\refint\feane.dll
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.pdb
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\feane.genruntimeconfig.cache
+D:\TranManhLinh\feane\feane -ASP\feane\feane\obj\Debug\net8.0\ref\feane.dll

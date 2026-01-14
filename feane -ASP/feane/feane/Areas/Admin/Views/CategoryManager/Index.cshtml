@@ -1,0 +1,128 @@
+﻿@{
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+
+}
+
+<!-- start -->
+<div class="row">
+    <div class="col-12">
+        <h3 class="content-heading" style="position:relative; left: 20px">Danh mục bài viết</h3>
+    </div>
+    <div class="col-12">
+        <div class="card">
+            <div class="card-body">
+                <div id="jsGrid-blog-category"></div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- end -->
+<!-- start -->
+<div class="row">
+    <div class="col-12">
+        <h3 class="content-heading" style="position:relative; left: 20px">Danh mục sản phẩm</h3>
+    </div>
+    <div class="col-12">
+        <div class="card">
+            <div class="card-body">
+                <div id="jsGrid-product-category"></div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- end -->
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jsgrid@1.5.3/dist/jsgrid.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/jsgrid@1.5.3/dist/jsgrid.min.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/jsgrid@1.5.3/dist/jsgrid-theme.min.css" />
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jsgrid@1.5.3/dist/jsgrid.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/jsgrid@1.5.3/dist/jsgrid.min.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/jsgrid@1.5.3/dist/jsgrid-theme.min.css" />
+
+<script>
+        $("#jsGrid-blog-category").jsGrid({
+        width: "100%",
+        inserting: true,
+        editing: true,
+        sorting: true,
+        paging: true,
+        autoload: true,
+         keyField: "CategoryId",
+
+        controller: {
+            loadData: () => $.get("/Admin/CategoryManager/GetBlogCategories"),
+            insertItem: item => $.ajax({
+                type: "POST",
+                url: "/Admin/CategoryManager/InsertBlogCategory",
+                contentType: "application/json",
+                data: JSON.stringify(item)
+            }),
+            updateItem: item => $.ajax({
+                type: "PUT",
+                url: "/Admin/CategoryManager/UpdateBlogCategory",
+                contentType: "application/json",
+                data: JSON.stringify(item)
+            }),
+            deleteItem: item => $.ajax({
+                type: "DELETE",
+                url: "/Admin/CategoryManager/DeleteBlogCategory?Category_id=" + item.category_id
+            })
+        },
+
+        fields: [
+            { name: "CategoryId", type: "number", width: 50, editing: false, visible: false },
+            { name: "Title", type: "text", title: "Tiêu đề", validate: "required" },
+            { name: "Alias", type: "text", title: "Alias" },
+            { name: "Position", type: "number", title: "Thứ tự" },
+            { name: "IsActive", type: "checkbox", title: "Hiển thị" },
+            { type: "control" }
+        ]
+    });
+
+        $("#jsGrid-product-category").jsGrid({
+        width: "100%",
+        inserting: true,
+        editing: true,
+        sorting: true,
+        paging: true,
+        autoload: true,
+         keyField: "CategoryId",
+        controller: {
+            loadData: () => $.get("/Admin/CategoryManager/GetProductCategories"),
+            insertItem: item => $.ajax({
+                type: "POST",
+                url: "/Admin/CategoryManager/InsertProductCategory",
+                contentType: "application/json",
+                data: JSON.stringify(item)
+            }),
+            updateItem: item => $.ajax({
+                type: "PUT",
+                url: "/Admin/CategoryManager/UpdateProductCategory",
+                contentType: "application/json",
+                data: JSON.stringify(item)
+            }),
+            deleteItem: item => $.ajax({
+                type: "DELETE",
+                url: "/Admin/CategoryManager/DeleteProductCategory?Category_id=" + item.category_id
+            })
+        },
+
+        fields: [
+            { name: "CategoryId", type: "number", width: 50, editing: false, visible: false },
+            { name: "Title", type: "text", title: "Tên danh mục", validate: "required" },
+            { name: "Alias", type: "text", title: "Alias" },
+            { name: "Position", type: "number", title: "Thứ tự" },
+            { name: "IsActive", type: "checkbox", title: "Hiển thị" },
+            { type: "control" }
+        ]
+    });
+
+</script>

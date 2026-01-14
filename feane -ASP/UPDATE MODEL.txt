@@ -1,0 +1,3 @@
+UPDATE MODEL
+
+scaffold-DbContext "data source=.; initial catalog=feane; integrated security=True; TrustServerCertificate=True;" Microsoft.EntityFrameworkCore.SqlServer -OutputDir Models -Force
